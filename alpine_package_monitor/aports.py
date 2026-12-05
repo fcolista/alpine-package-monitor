@@ -54,15 +54,35 @@ def update_repo(repo_url: str, target_dir: str | Path) -> None:
 
             shutil.rmtree(target, ignore_errors=True)
 
-        logger.info("Cloning %s...", repo_url)
-        result = subprocess.run(
+        logger.info("Cloning %s (this may take a while)...", repo_url)
+        # Stream output in real-time so user sees progress
+        proc = subprocess.Popen(
             ["git", "clone", "--depth=1", repo_url, str(target)],
-            check=False,
-            capture_output=True,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
             text=True,
+            bufsize=1,
         )
-        if result.returncode != 0:
-            raise RuntimeError(f"git clone failed: {result.stderr.strip()}")
+        output_lines = []
+        assert proc.stdout is not None
+        for line in proc.stdout:
+            line = line.rstrip()
+            output_lines.append(line)
+            # Show progress lines (containing "Receiving", "Resolving", "Cloning", etc.)
+            if any(
+                keyword in line.lower()
+                for keyword in ["receiving", "resolving", "cloning", "remote:", "compressing"]
+            ):
+                logger.info("  %s", line)
+            elif line.strip():
+                logger.debug("  %s", line)
+
+        proc.wait()
+        if proc.returncode != 0:
+            error_output = "\n".join(output_lines)
+            raise RuntimeError(f"git clone failed:\n{error_output}")
+
+        logger.info("Clone completed successfully")
 
 
 def _extract_field(content: str, pattern: str) -> str | None:
