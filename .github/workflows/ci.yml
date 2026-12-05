@@ -115,7 +115,6 @@ jobs:
           body_path: changelog.md
           draft: false
           prerelease: false
-          fail_on_unmatched: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
