@@ -133,13 +133,21 @@ jobs:
         run: pip install build twine
       - name: Build package
         run: python -m build
+      - name: Check if PYPI_API_TOKEN is set
+        id: check_token
+        run: |
+          if [ -n "${{ secrets.PYPI_API_TOKEN }}" ]; then
+            echo "has_token=true" >> $GITHUB_OUTPUT
+          else
+            echo "has_token=false" >> $GITHUB_OUTPUT
+          fi
       - name: Publish to PyPI (Trusted Publishing)
-        if: ${{ secrets.PYPI_API_TOKEN == '' }}
+        if: steps.check_token.outputs.has_token == 'false'
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
           skip_existing: true
       - name: Publish to PyPI (API Token)
-        if: ${{ secrets.PYPI_API_TOKEN != '' }}
+        if: steps.check_token.outputs.has_token == 'true'
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
           password: ${{ secrets.PYPI_API_TOKEN }}
