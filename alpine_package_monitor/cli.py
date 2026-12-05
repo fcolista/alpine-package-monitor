@@ -51,6 +51,12 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="Disable Telegram notifications even if configured.",
     )
+    parser.add_argument(
+        "--filter",
+        type=str,
+        default="",
+        help="Comma-separated list of categories to show (upgrade, up-to-date, no-version, downgrade, invalid). Default: all",
+    )
     return parser
 
 
@@ -90,6 +96,11 @@ def main(argv: list[str] | None = None) -> int:
     except Exception:
         logger.exception("Fatal error")
         return 1
+
+    # Apply filter if specified
+    if args.filter:
+        filter_set = {f.strip().lower() for f in args.filter.split(",")}
+        results = {k: v for k, v in results.items() if k.lower() in filter_set}
 
     if args.format == "console":
         from .report import format_console
