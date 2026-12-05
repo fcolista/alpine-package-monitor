@@ -1,5 +1,11 @@
 services:
   alpine-package-monitor:
     build: .
+    working_dir: /home/appuser
     volumes:
-      - ./config.yaml:/app/config.yaml
+      - ./config.yaml:/app/config/alpine-package-monitor/config.yaml:ro
+      - ./version_history.yaml:/home/appuser/version_history.yaml
+    environment:
+      - XDG_CONFIG_HOME=/app/config
+    # Optional: override secrets via environment
+    # - APM_API_KEY=your_api_key_here

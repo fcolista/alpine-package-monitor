@@ -1,111 +1,149 @@
 # alpine-package-monitor
-This script monitors packages maintained by a specific maintainer in the Alpine Linux `aports` repository. It checks for new versions of these packages using the [release-monitoring.org](https://release-monitoring.org/) API and notifies you if an upgrade is available. 
 
-The script is designed to handle package name mismatches and supports advanced features like filtering by check intervals and sending notifications via Telegram .
-
----
+Monitor packages maintained by a specific maintainer in the Alpine Linux `aports` repository and check for new upstream versions using [release-monitoring.org](https://release-monitoring.org/).
 
 ## Features
 
-- **Automatic Repository Updates**: Clones or updates the Alpine Linux `aports` repository.
-- **Maintainer Filtering**: Finds packages maintained by a specific maintainer.
-- **Version Comparison**: Compares the current version in `APKBUILD` with the latest version from `release-monitoring.org`.
-- **Advanced Name Matching**: Handles package name mismatches by checking `_pkgreal` (for Perl packages) and `_pkgname` (for Python packages).
-- **Categorized Output**: Organizes results into:
-  - **Upgrade Available**
-  - **Up-to-Date**
-  - **No Version Found**
-  - **Downgrade Detected**
-  - **Invalid Version Format**
-- **Telegram Notifications**: Sends notifications via a Telegram bot (optional).
-- **Check Intervals**: Skips packages that were recently checked (configurable).
-
----
+- **Automatic repository updates**: Clones or updates the Alpine Linux `aports` repository via git.
+- **Maintainer filtering**: Finds packages maintained by a specific maintainer.
+- **Alpine-specific version comparison**: Correctly handles `pkgrel` (e.g. `1.2.3-r0`) and upstream suffixes such as `_p1`, `alpha`, `beta`, `rc`.
+- **Alternative name matching**: Supports `_pkgreal` (Perl packages) and `_pkgname` (Python packages) to handle name mismatches.
+- **Categorized results**: Organizes output into:
+  - Upgrade Available
+  - Up-to-Date
+  - No Version Found
+  - Downgrade Detected
+  - Invalid Version Format
+- **Check intervals**: Skips packages checked recently (configurable via `check_interval_days`).
+- **Telegram notifications**: Optional async notifications via a Telegram bot.
+- **Multiple output formats**: Console, JSON, and CSV.
+- **Dry-run mode**: Runs everything without sending notifications or saving history.
+- **Installable package**: Distributed as a Python package with a console entry point.
 
 ## Prerequisites
 
-- **Python 3.7+**
-  Required Python libraries:
-  ```bash
-  pip install aiohttp packaging pyyaml
-  ```
+- Python 3.9+
+- `git` (to clone and update aports)
+- A valid API key from [release-monitoring.org](https://release-monitoring.org/)
 
-**Git:** To clone and update the aports repository.
+Python dependencies: `aiohttp`, `packaging`, `pyyaml`, `requests`.
 
-**API Key:** A valid API key from [release-monitoring.org](https://release-monitoring.org/).
+## Installation
 
----
+### From source
 
-## Setup
-- **Clone the repository**
-```
-git clone https://github.com/yourusername/alpine-package-monitor.git
-cd alpine-package-monitor
-```
-- **Install dependencies**
 ```bash
-pip install -r requirements.txt
+git clone https://github.com/fcolista/alpine-package-monitor.git
+cd alpine-package-monitor
+pip install -e .
 ```
-- **Create configuration file**
+
+### With Docker
+
+```bash
+docker-compose up
+```
+
+## Configuration
+
+Copy `config.yaml.example` to `config.yaml` (or to `~/.config/alpine-package-monitor/config.yaml`) and edit the values:
+
 ```yaml
 aports_repo_url: "https://gitlab.alpinelinux.org/alpine/aports.git"
-aports_dir: "aports"
+aports_dir: "./aports"
 maintainer: "Your Name <your.email@example.com>"
 release_monitoring_api_url: "https://release-monitoring.org/api/v2/projects/"
 api_key: "your_api_key_here"
 distribution: "alpine"
-check_interval_days: 1  # Optional: Set to 0 to always check
-telegram_bot_token: "your_telegram_bot_token"  # Optional
-telegram_chat_id: "your_telegram_chat_id"  # Optional
-```
-- **Run the script**
-```bash
-python3 check_aports.py
+check_interval_days: 0  # 0 = always check
+
+# Optional: Telegram notifications
+# telegram_bot_token: "your_telegram_bot_token"
+# telegram_chat_id: "your_telegram_chat_id"
 ```
 
----
-
-## Configuration
-
-```config.yaml```
-
-| **Key** | **Description** |
-| --- | --- |
-|```aports_repo_url```|	URL of the Alpine Linux aports repository.|
-|```aports_dir```|	Directory to clone/update the aports repository.|
-|```maintainer```|	Maintainer string to filter packages (e.g., Your Name <your.email@example.com>).|
-|```release_monitoring_api_url```|	URL of the release-monitoring.org API.|
-|```api_key```|	API key for release-monitoring.org.|
-|```distribution```|	Distribution to filter packages (e.g., alpine).|
-|```check_interval_days```|	Number of days to wait before rechecking a package (set to 0 to always check).|
-|```telegram_bot_token```|	Telegram bot token for notifications (optional).|
-|```telegram_chat_id```|	Telegram chat ID for notifications (optional).|
-
----
+Every key can be overridden via environment variables with the `APM_` prefix (e.g. `APM_API_KEY`, `APM_MAINTAINER`).
 
 ## Usage
 
-**Running the Script**
-- **Basic Usage:**
-
 ```bash
-python3 check_aports.py
-```
-- **Output Example:**
-```
-Cloning https://gitlab.alpinelinux.org/alpine/aports.git...
-Looking for packages maintained by: Your Name <your.email@example.com>
-Found package: raft (version 0.18.1)
-Found package: xmlstarlet (version 1.6.1)
-Found 2 packages maintained by Your Name <your.email@example.com>
-Checking 2 packages...
+# Basic run (console output)
+alpine-package-monitor --config config.yaml
 
+# Custom configuration file
+alpine-package-monitor --config /path/to/config.yaml
+
+# JSON or CSV output
+alpine-package-monitor --format json
+alpine-package-monitor --format csv
+
+# Dry-run (no notifications, no history saved)
+alpine-package-monitor --dry-run
+
+# Disable Telegram even if configured
+alpine-package-monitor --no-telegram
+
+# Increase verbosity
+alpine-package-monitor -v
+# or
+alpine-package-monitor -vv
+```
+
+### Example console output
+
+```
 === Upgrade Available ===
 🚀 Upgrade available for raft: 0.18.1 -> 1.7.2
 
 === Up-to-Date ===
 ✅ xmlstarlet is up to date (1.6.1)
+
+=== No Version Found ===
+❌ some-pkg: No version information found in release-monitoring.org
 ```
 
-- **Telegram Notifications:**
-If Telegram credentials are provided in ```config.yaml```, notifications will be sent to the specified chat.
+## Development
+
+```bash
+# Install development dependencies
+make dev-install
+
+# Run the test suite
+make test
+
+# Run the linter
+make lint
+
+# Format the code
+make format
+```
+
+## Project structure
+
+```
+alpine-package-monitor/
+├── alpine_package_monitor/   # Python package
+│   ├── __init__.py
+│   ├── cli.py                # Command-line interface
+│   ├── config.py             # Configuration loading
+│   ├── main.py               # Main orchestration logic
+│   ├── aports.py             # APKBUILD parsing and git handling
+│   ├── api.py                # release-monitoring.org API client
+│   ├── versions.py           # Alpine-specific version comparison
+│   ├── notifier.py           # Notifications (Telegram, console)
+│   ├── history.py            # Version check history
+│   └── report.py             # Output formatting (console, JSON, CSV)
+├── tests/                    # Unit tests
+├── config.yaml.example       # Configuration example
+├── .gitignore                # Git ignore rules
+├── Dockerfile                # Docker image
+├── docker-compose.yml        # Docker Compose file
+├── Makefile                  # Convenience commands
+├── pyproject.toml            # Package metadata and build config
+├── requirements.txt          # Production dependencies
+└── README.md
+```
+
+## License
+
+MIT. See `LICENSE`.

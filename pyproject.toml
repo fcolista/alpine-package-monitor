@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "alpine-package-monitor"
+version = "0.9.9"
+description = "Monitor Alpine Linux aports packages for new upstream versions"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "fcolista", email = "fcolista@example.com" },
+]
+keywords = ["alpine", "aports", "monitoring", "release-monitoring"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Environment :: Console",
+    "Topic :: System :: Systems Administration",
+    "Topic :: Utilities",
+]
+
+dependencies = [
+    "aiohttp>=3.8.0",
+    "packaging>=21.0",
+    "pyyaml>=6.0",
+    "requests>=2.25.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21.0",
+    "ruff>=0.1.0",
+    "black>=23.0",
+]
+
+[project.scripts]
+alpine-package-monitor = "alpine_package_monitor.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["alpine_package_monitor"]

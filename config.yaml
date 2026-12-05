@@ -1,8 +1,8 @@
-aports_repo_url: "https://gitlab.alpinelinux.org/alpine/aports.git"
+aports_repo_url: "https://github.com/alpinelinux/aports.git"
 aports_dir: "./aports"
-maintainer: "Your Name <your.email@example.com>"
+maintainer: "Name Surname <email@fqdn>"
 release_monitoring_api_url: "https://release-monitoring.org/api/v2/projects/"
-api_key: "your_api_key_here"
+api_key: ""
 distribution: "alpine"
 # Optional: Telegram bot configuration
 # telegram_bot_token: "your_telegram_bot_token"
