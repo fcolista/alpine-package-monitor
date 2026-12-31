@@ -18,6 +18,9 @@ Monitor packages maintained by a specific maintainer in the Alpine Linux `aports
 - **Telegram notifications**: Optional async notifications via a Telegram bot.
 - **Multiple output formats**: Console, JSON, and CSV.
 - **Dry-run mode**: Runs everything without sending notifications or saving history.
+- **CLI subcommands**: `check` (default package check) and `serve` (starts a FastAPI web server with `--host`, `--port`, `--reload`).
+- **Web dashboard**: Browser-based dashboard (`GET /`), health endpoint (`/api/status`), on-demand check trigger (`/api/run`) and sanitized config endpoint (`/api/config`).
+- **Optional web dependencies**: install with `pip install -e .[web]` for FastAPI, Uvicorn and Jinja2.
 - **Installable package**: Distributed as a Python package with a console entry point.
 
 ## Prerequisites
@@ -27,6 +30,8 @@ Monitor packages maintained by a specific maintainer in the Alpine Linux `aports
 - A valid API key from [release-monitoring.org](https://release-monitoring.org/)
 
 Python dependencies: `aiohttp`, `packaging`, `pyyaml`, `requests`.
+
+Optional web dependencies (for the `serve` command): `fastapi`, `uvicorn`, `jinja2`. Install with `pip install -e .[web]`.
 
 ## Installation
 
@@ -79,6 +84,9 @@ alpine-package-monitor --format csv
 
 # Dry-run (no notifications, no history saved)
 alpine-package-monitor --dry-run
+
+# Start the web dashboard
+alpine-package-monitor serve --host 127.0.0.1 --port 8080 --reload
 
 # Disable Telegram even if configured
 alpine-package-monitor --no-telegram
@@ -133,6 +141,11 @@ alpine-package-monitor/
 │   ├── notifier.py           # Notifications (Telegram, console)
 │   ├── history.py            # Version check history
 │   └── report.py             # Output formatting (console, JSON, CSV)
+│   └── web/                  # FastAPI web server & dashboard
+│       ├── __init__.py       # FastAPI app entry point
+│       ├── main.py           # Routes: /, /api/status, /api/run, /api/config
+│       ├── static/           # CSS and JS assets
+│       └── templates/        # Jinja2 dashboard template
 ├── tests/                    # Unit tests
 ├── config.yaml.example       # Configuration example
 ├── .gitignore                # Git ignore rules
