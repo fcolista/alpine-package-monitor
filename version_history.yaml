@@ -1,0 +1,2329 @@
+acccheck:
+  current_version: 0.2.1
+  last_checked: '2026-12-06T08:03:37.687688+00:00'
+  latest_version: 0-2-1
+acme.sh:
+  current_version: 3.1.7
+  last_checked: '2026-12-06T08:03:21.026056+00:00'
+  latest_version: 3.1.7
+aha:
+  current_version: 0.5.1
+  last_checked: '2026-12-06T08:03:35.386939+00:00'
+  latest_version: 0.5.1
+aircrack-ng:
+  current_version: '1.7'
+  last_checked: '2026-12-06T08:03:18.864403+00:00'
+  latest_version: '1.7'
+alien:
+  current_version: 8.95.9
+  last_checked: '2026-12-06T08:03:43.413434+00:00'
+  latest_version: 8.95.9
+alpine-lift:
+  current_version: 0.2.0
+  last_checked: '2026-12-05T15:41:34.810288+00:00'
+  latest_version: 0.2.0
+anytun:
+  current_version: 0.3.8
+  last_checked: '2026-12-06T08:03:43.499083+00:00'
+apache-mod-auth-gssapi:
+  current_version: 1.6.5
+  last_checked: '2026-12-05T15:41:30.499791+00:00'
+apache-mod-auth-kerb:
+  current_version: '5.4'
+  last_checked: '2026-12-06T08:04:00.784351+00:00'
+apache-mod-auth-radius:
+  current_version: 1.6.0
+  last_checked: '2026-12-06T08:04:00.560288+00:00'
+api-sanity-checker:
+  current_version: 1.98.7
+  last_checked: '2026-12-06T08:03:51.851838+00:00'
+  latest_version: 1.98.7
+argp-standalone:
+  current_version: 1.5.0
+  last_checked: '2026-12-06T08:03:47.360244+00:00'
+  latest_version: 1.4.1
+arping:
+  current_version: '2.29'
+  last_checked: '2026-12-06T08:03:36.550411+00:00'
+  latest_version: 1.0.3
+arpwatch:
+  current_version: '3.9'
+  last_checked: '2026-12-06T08:03:55.678110+00:00'
+  latest_version: '3.9'
+asn:
+  current_version: 0.83.0
+  last_checked: '2026-12-06T08:03:24.833148+00:00'
+  latest_version: 0.83.0
+atomicparsley:
+  current_version: '20240608'
+  last_checked: '2026-12-05T15:41:31.022189+00:00'
+  latest_version: 20240608.083822.1ed9031
+bam:
+  current_version: 0.5.1
+  last_checked: '2026-12-06T08:03:24.817324+00:00'
+  latest_version: 0.5.1
+bareos:
+  current_version: 25.1.3
+  last_checked: '2026-12-06T08:03:25.996045+00:00'
+baresip:
+  current_version: 4.10.0
+  last_checked: '2026-12-05T15:41:28.354890+00:00'
+  latest_version: 4.13.0
+barman:
+  current_version: 3.19.1
+  last_checked: '2026-12-05T15:41:31.585816+00:00'
+  latest_version: 3.21.0
+bcg729:
+  current_version: 1.1.2
+  last_checked: '2026-12-05T15:41:26.819785+00:00'
+  latest_version: 1.1.2
+bctoolbox:
+  current_version: 5.4.126
+  last_checked: '2026-12-06T08:03:57.974139+00:00'
+  latest_version: 5.4.130
+beanstalkd:
+  current_version: '1.13'
+  last_checked: '2026-12-05T15:41:36.055660+00:00'
+  latest_version: '1.13'
+belcard:
+  current_version: 5.3.105
+  last_checked: '2026-12-05T15:41:33.307575+00:00'
+  latest_version: 5.4.99
+belle-sip:
+  current_version: 5.3.105
+  last_checked: '2026-12-05T15:41:32.591020+00:00'
+  latest_version: 5.4.130
+belr:
+  current_version: 5.3.105
+  last_checked: '2026-12-05T15:41:28.046136+00:00'
+  latest_version: 5.4.130
+biber:
+  current_version: '2.22'
+  last_checked: '2026-12-06T08:03:26.694060+00:00'
+  latest_version: '2.24'
+biblatex:
+  current_version: '3.22'
+  last_checked: '2026-12-06T08:03:17.892582+00:00'
+binwalk:
+  current_version: 3.1.0
+  last_checked: '2026-12-05T15:41:33.958150+00:00'
+  latest_version: 3.1.0
+bmon:
+  current_version: '5.0'
+  last_checked: '2026-12-05T15:41:35.991530+00:00'
+  latest_version: '5.0'
+boxes:
+  current_version: 2.3.1
+  last_checked: '2026-12-05T15:41:35.192398+00:00'
+  latest_version: 2.3.2
+byobu:
+  current_version: '7.24'
+  last_checked: '2026-12-06T08:03:48.262473+00:00'
+  latest_version: '7.24'
+cachefilesd:
+  current_version: 0.10.10
+  last_checked: '2026-12-06T08:03:42.539105+00:00'
+  latest_version: 0.10.10
+certbot:
+  current_version: 5.10.0
+  last_checked: '2026-12-06T08:03:29.462873+00:00'
+  latest_version: 5.10.0
+certbot-apache:
+  current_version: 5.10.0
+  last_checked: '2026-12-06T08:03:43.875572+00:00'
+  latest_version: 5.10.0
+certbot-nginx:
+  current_version: 5.10.0
+  last_checked: '2026-12-06T08:03:41.190273+00:00'
+  latest_version: 5.10.0
+cgiirc:
+  current_version: 0.5.13
+  last_checked: '2026-12-05T15:41:28.413950+00:00'
+cgreen:
+  current_version: 1.7.0
+  last_checked: '2026-12-06T08:03:32.960374+00:00'
+  latest_version: 1.7.0
+charybdis:
+  current_version: 4.1.2
+  last_checked: '2026-12-06T08:03:27.883827+00:00'
+  latest_version: 2.0.0
+chromaprint:
+  current_version: 1.6.2
+  last_checked: '2026-12-06T08:03:59.476823+00:00'
+  latest_version: 1.6.2
+cifs-utils:
+  current_version: '7.9'
+  last_checked: '2026-12-06T08:03:49.221304+00:00'
+  latest_version: '7.9'
+ckermit:
+  current_version: 11.1.516
+  last_checked: '2026-12-06T08:03:40.119018+00:00'
+  latest_version: 9.0.302
+cni-plugins:
+  current_version: 1.10.0
+  last_checked: '2026-12-06T08:03:17.564040+00:00'
+  latest_version: 1.10.0
+consul-replicate:
+  current_version: 0.4.0
+  last_checked: '2026-12-05T15:41:30.560413+00:00'
+consul-template:
+  current_version: 0.43.1
+  last_checked: '2026-12-06T08:03:18.164671+00:00'
+  latest_version: 0.43.1
+copy-router-config:
+  current_version: '1.0'
+  last_checked: '2026-12-06T08:03:27.936080+00:00'
+copyq:
+  current_version: 17.0.0
+  last_checked: '2026-12-05T15:41:35.119769+00:00'
+  latest_version: 17.0.0
+cri-o:
+  current_version: 1.37.4
+  last_checked: '2026-12-06T08:03:39.026143+00:00'
+  latest_version: 1.37.5
+cri-tools:
+  current_version: 1.36.0
+  last_checked: '2026-12-06T08:03:32.970328+00:00'
+  latest_version: 1.37.0
+cunit:
+  current_version: 2.1.3
+  last_checked: '2026-12-06T08:03:50.408220+00:00'
+  latest_version: 2.1-3
+cvechecker:
+  current_version: '4.0'
+  last_checked: '2026-12-06T08:03:52.413956+00:00'
+  latest_version: '3.9'
+darkice:
+  current_version: '1.6'
+  last_checked: '2026-12-06T08:03:42.032400+00:00'
+  latest_version: '1.4'
+dateutils:
+  current_version: 0.4.12
+  last_checked: '2026-12-06T08:03:46.458231+00:00'
+  latest_version: 0.4.12
+ddclient:
+  current_version: 4.0.0
+  last_checked: '2026-12-06T08:03:28.736692+00:00'
+  latest_version: 4.0.0
+dhcp-probe:
+  current_version: 1.3.1
+  last_checked: '2026-12-06T08:04:00.043361+00:00'
+dhcping:
+  current_version: '1.2'
+  last_checked: '2026-12-06T08:03:30.239704+00:00'
+diakonos:
+  current_version: 0.10.0
+  last_checked: '2026-12-06T08:03:46.007078+00:00'
+dmg2img:
+  current_version: 1.6.7
+  last_checked: '2026-12-06T08:03:33.985963+00:00'
+  latest_version: 1.6.7
+dnsrecon:
+  current_version: 1.6.3
+  last_checked: '2026-12-06T08:03:39.117394+00:00'
+  latest_version: 1.7.0
+dnstracer:
+  current_version: '1.10'
+  last_checked: '2026-12-06T08:03:23.543248+00:00'
+  latest_version: '1.10'
+dolt:
+  current_version: 2.7.7
+  last_checked: '2026-12-05T15:41:26.352373+00:00'
+dqlite:
+  current_version: 1.18.8
+  last_checked: '2026-12-06T08:03:45.539388+00:00'
+  latest_version: 1.18.8
+dropwatch:
+  current_version: 1.5.5
+  last_checked: '2026-12-05T15:41:33.092926+00:00'
+  latest_version: 1.5.5
+dublin-traceroute:
+  current_version: 0.4.2
+  last_checked: '2026-12-05T15:41:25.595497+00:00'
+duplicity:
+  current_version: 3.1.0
+  last_checked: '2026-12-06T08:03:40.162473+00:00'
+  latest_version: 3.2.2
+duply:
+  current_version: 2.5.6
+  last_checked: '2026-12-06T08:03:59.183830+00:00'
+  latest_version: 2.5.6
+dvdauthor:
+  current_version: 0.7.2
+  last_checked: '2026-12-06T08:03:45.675915+00:00'
+  latest_version: 0.7.2
+dynamips:
+  current_version: 0.2.26
+  last_checked: '2026-12-06T08:03:24.156441+00:00'
+  latest_version: 0.2.26
+eggdbus:
+  current_version: '0.6'
+  last_checked: '2026-12-06T08:03:43.740911+00:00'
+envconsul:
+  current_version: 0.14.1
+  last_checked: '2026-12-05T15:41:31.635019+00:00'
+etcd:
+  current_version: 3.7.4
+  last_checked: '2026-12-06T08:03:17.750287+00:00'
+  latest_version: 3.7.4
+eventlog:
+  current_version: 0.2.13
+  last_checked: '2026-12-06T08:03:53.293417+00:00'
+  latest_version: 0.2.13
+expect:
+  current_version: 5.45.4
+  last_checked: '2026-12-06T08:03:50.957837+00:00'
+  latest_version: 1.0.8
+extundelete:
+  current_version: 0.2.4
+  last_checked: '2026-12-05T15:41:27.206350+00:00'
+  latest_version: 0.2.4
+ezstream:
+  current_version: 1.0.2
+  last_checked: '2026-12-06T08:03:38.645788+00:00'
+  latest_version: 1.0.2
+f3:
+  current_version: '10.0'
+  last_checked: '2026-12-06T08:03:29.064530+00:00'
+  latest_version: '10.0'
+fatresize:
+  current_version: 1.1.0
+  last_checked: '2026-12-05T15:41:25.865662+00:00'
+  latest_version: 1.1.0
+figlet:
+  current_version: 2.2.5
+  last_checked: '2026-12-06T08:03:42.532641+00:00'
+  latest_version: 2.2.5
+flannel:
+  current_version: 0.28.11
+  last_checked: '2026-12-06T08:03:58.407764+00:00'
+  latest_version: 0.28.11
+font-awesome:
+  current_version: 7.3.1
+  last_checked: '2026-12-06T08:04:00.444220+00:00'
+font-opensans:
+  current_version: 0_git20210927
+  last_checked: '2026-12-06T08:03:39.474562+00:00'
+freetdm:
+  current_version: 0_git20210830
+  last_checked: '2026-12-06T08:03:52.405215+00:00'
+gccmakedep:
+  current_version: 1.0.5
+  last_checked: '2026-12-06T08:03:35.200985+00:00'
+  latest_version: 1.0.5
+gengetopt:
+  current_version: 2.23.1
+  last_checked: '2026-12-06T08:03:55.334441+00:00'
+  latest_version: 2.23.1
+ginger:
+  current_version: 2.4.0
+  last_checked: '2026-12-05T15:41:33.314681+00:00'
+gingerbase:
+  current_version: 2.3.0
+  last_checked: '2026-12-05T15:41:27.155313+00:00'
+git-review:
+  current_version: 2.5.0
+  last_checked: '2026-12-06T08:03:46.516396+00:00'
+  latest_version: 2.5.0
+glances:
+  current_version: 4.5.9
+  last_checked: '2026-12-06T08:03:47.074300+00:00'
+  latest_version: 5.0.0
+gnome-common:
+  current_version: 3.18.0
+  last_checked: '2026-12-05T15:41:32.486517+00:00'
+  latest_version: 3.18.0
+gource:
+  current_version: '0.56'
+  last_checked: '2026-12-06T08:03:17.692119+00:00'
+  latest_version: '0.56'
+graphicsmagick:
+  current_version: 1.3.49
+  last_checked: '2026-12-06T08:03:20.421772+00:00'
+  latest_version: 1.3.50
+greenbone-feed-sync:
+  current_version: 25.5.0
+  last_checked: '2026-12-05T15:41:36.055305+00:00'
+  latest_version: 25.5.0
+grepcidr3:
+  current_version: 3.0.3
+  last_checked: '2026-12-06T08:03:27.111369+00:00'
+gsa:
+  current_version: 28.6.0
+  last_checked: '2026-12-06T08:03:27.382577+00:00'
+  latest_version: '1.0'
+gsad:
+  current_version: 27.7.0
+  last_checked: '2026-12-06T08:03:33.775312+00:00'
+gstreamermm:
+  current_version: 1.10.0
+  last_checked: '2026-12-05T15:41:31.497769+00:00'
+  latest_version: 1.10.0
+gtest:
+  current_version: 1.18.0
+  last_checked: '2026-12-06T08:03:57.973276+00:00'
+  latest_version: 0.1.5
+gtkmm3:
+  current_version: 3.24.11
+  last_checked: '2026-12-06T08:03:24.899461+00:00'
+guake:
+  current_version: 3.10.1
+  last_checked: '2026-12-05T15:41:33.535516+00:00'
+  latest_version: 3.10.1
+gvm-libs:
+  current_version: 23.18.0
+  last_checked: '2026-12-06T08:03:33.559340+00:00'
+  latest_version: 23.20.1
+gvm-tools:
+  current_version: 26.1.2
+  last_checked: '2026-12-06T08:03:32.970119+00:00'
+  latest_version: 26.1.2
+gvmd:
+  current_version: 26.43.0
+  last_checked: '2026-12-06T08:03:41.991968+00:00'
+hivex:
+  current_version: 1.3.25
+  last_checked: '2026-12-06T08:03:34.798397+00:00'
+  latest_version: 1.3.26
+html-xml-utils:
+  current_version: '8.8'
+  last_checked: '2026-12-06T08:03:37.565874+00:00'
+  latest_version: '8.8'
+html2text:
+  current_version: 2.4.0
+  last_checked: '2026-12-06T08:03:36.277485+00:00'
+  latest_version: 0.17.4
+hw-probe:
+  current_version: 1.6.6
+  last_checked: '2026-12-05T15:41:25.650956+00:00'
+  latest_version: 1.6.6
+hylafaxplus:
+  current_version: 7.0.12
+  last_checked: '2026-12-06T08:03:37.093937+00:00'
+i2c-tools:
+  current_version: '4.4'
+  last_checked: '2026-12-06T08:03:32.184071+00:00'
+  latest_version: '4.4'
+icecast:
+  current_version: 2.5.0
+  last_checked: '2026-12-06T08:03:47.883958+00:00'
+  latest_version: 2.5.0
+ices:
+  current_version: 2.0.3
+  last_checked: '2026-12-06T08:03:22.395371+00:00'
+  latest_version: 2.0.3
+icinga-php-library:
+  current_version: 1.2.1
+  last_checked: '2026-12-06T08:03:42.517508+00:00'
+  latest_version: 1.2.2
+icinga-php-thirdparty:
+  current_version: 1.1.0
+  last_checked: '2026-12-06T08:03:44.412098+00:00'
+  latest_version: 1.1.0
+icinga2:
+  current_version: 2.16.5
+  last_checked: '2026-12-06T08:03:16.687945+00:00'
+  latest_version: 2.16.6
+icingaweb2:
+  current_version: 2.14.1
+  last_checked: '2026-12-06T08:03:34.583783+00:00'
+  latest_version: 2.14.1
+icingaweb2-module-businessprocess:
+  current_version: 2.6.0
+  last_checked: '2026-12-05T15:41:25.847138+00:00'
+icingaweb2-module-director:
+  current_version: 1.12.1
+  last_checked: '2026-12-06T08:03:59.606839+00:00'
+  latest_version: 1.12.1
+icingaweb2-module-fileshipper:
+  current_version: 1.3.0
+  last_checked: '2026-12-05T15:41:31.267782+00:00'
+  latest_version: 1.3.0
+icingaweb2-module-generictts:
+  current_version: 2.1.0
+  last_checked: '2026-12-05T15:41:33.500727+00:00'
+icingaweb2-module-incubator:
+  current_version: 0.23.0
+  last_checked: '2026-12-06T08:03:16.587516+00:00'
+  latest_version: 0.23.0
+icingaweb2-module-pnp:
+  current_version: 1.1.0
+  last_checked: '2026-12-05T15:41:28.327447+00:00'
+  latest_version: 1.1.0
+iotop:
+  current_version: '0.6'
+  last_checked: '2026-12-06T08:03:34.916460+00:00'
+  latest_version: '0.6'
+ipcalc:
+  current_version: 1.2.0
+  last_checked: '2026-12-06T08:03:44.194663+00:00'
+  latest_version: '0.51'
+iptstate:
+  current_version: 2.3.0
+  last_checked: '2026-12-06T08:03:26.389561+00:00'
+  latest_version: 2.3.0
+jbigkit:
+  current_version: '2.1'
+  last_checked: '2026-12-05T15:41:30.197457+00:00'
+  latest_version: '2.2'
+jenkins:
+  current_version: 2.580.3
+  last_checked: '2026-12-06T08:03:19.457753+00:00'
+  latest_version: '2.593'
+joe:
+  current_version: '4.8'
+  last_checked: '2026-12-06T08:03:56.052077+00:00'
+  latest_version: '4.8'
+john:
+  current_version: 1.9.0
+  last_checked: '2026-12-06T08:03:35.873106+00:00'
+  latest_version: 1.9.0
+keybinder3:
+  current_version: 0.3.2
+  last_checked: '2026-12-06T08:03:44.449053+00:00'
+  latest_version: 0.3.2
+keystone:
+  current_version: 0.9.2
+  last_checked: '2026-12-05T15:41:25.864941+00:00'
+  latest_version: 0.9.2
+kimchi:
+  current_version: 3.0.0
+  last_checked: '2026-12-05T15:41:29.709853+00:00'
+  latest_version: 3.0.0
+kitty:
+  current_version: 0.48.2
+  last_checked: '2026-12-06T08:03:26.015445+00:00'
+  latest_version: 0.51.1
+kubernetes:
+  current_version: 1.37.3
+  last_checked: '2026-12-06T08:03:35.989814+00:00'
+  latest_version: 1.37.3
+lapack:
+  current_version: 3.12.1
+  last_checked: '2026-12-06T08:03:58.972083+00:00'
+  latest_version: 3.12.1
+lastpass-cli:
+  current_version: 1.6.2
+  last_checked: '2026-12-06T08:03:38.406471+00:00'
+  latest_version: 1.6.2
+leptonica:
+  current_version: 1.87.0
+  last_checked: '2026-12-06T08:03:22.686668+00:00'
+  latest_version: 1.87.0
+libcaca:
+  current_version: 0.99_beta20
+  last_checked: '2026-12-05T15:41:35.991264+00:00'
+libdatachannel:
+  current_version: 0.24.8
+  last_checked: '2026-12-06T08:03:28.212238+00:00'
+  latest_version: 0.25.0
+libdroplet:
+  current_version: '2.0'
+  last_checked: '2026-12-06T08:03:59.683572+00:00'
+libgcab:
+  current_version: '1.6'
+  last_checked: '2026-12-06T08:03:19.787661+00:00'
+libgpod:
+  current_version: 0.8.3
+  last_checked: '2026-12-06T08:03:37.176122+00:00'
+  latest_version: 0.8.3
+libgusb:
+  current_version: 0.4.9
+  last_checked: '2026-12-06T08:03:26.653322+00:00'
+  latest_version: 0.4.9
+libharu:
+  current_version: 2.4.6
+  last_checked: '2026-12-06T08:03:58.732879+00:00'
+  latest_version: 2.4.6
+libido3:
+  current_version: 13.10.0
+  last_checked: '2026-12-06T08:03:26.200861+00:00'
+libigloo:
+  current_version: 0.9.5
+  last_checked: '2026-12-06T08:03:49.516833+00:00'
+  latest_version: 0.9.5
+libks:
+  current_version: 2.0.11
+  last_checked: '2026-12-06T08:03:53.103653+00:00'
+  latest_version: 2.1.0
+liblangtag:
+  current_version: 0.6.7
+  last_checked: '2026-12-06T08:03:26.075769+00:00'
+  latest_version: 0.6.8
+libmhash:
+  current_version: 0.9.9.9
+  last_checked: '2026-12-05T15:41:32.482725+00:00'
+libmnl:
+  current_version: 1.0.5
+  last_checked: '2026-12-06T08:03:55.555000+00:00'
+  latest_version: 1.0.5
+libmrss:
+  current_version: 0.19.2
+  last_checked: '2026-12-05T15:41:30.779524+00:00'
+  latest_version: 0.19.4
+libnids:
+  current_version: '1.26'
+  last_checked: '2026-12-06T08:03:39.092193+00:00'
+  latest_version: '1.26'
+libnxml:
+  current_version: 0.18.3
+  last_checked: '2026-12-05T15:41:35.119679+00:00'
+  latest_version: 0.18.6
+libre:
+  current_version: 4.10.0
+  last_checked: '2026-12-05T15:41:28.726495+00:00'
+  latest_version: 4.13.0
+libshout:
+  current_version: 2.4.6
+  last_checked: '2026-12-06T08:03:54.125811+00:00'
+  latest_version: 2.4.6
+libtins:
+  current_version: '4.6'
+  last_checked: '2026-12-05T15:41:32.933526+00:00'
+  latest_version: '4.6'
+libupnp:
+  current_version: 1.18.5
+  last_checked: '2026-12-06T08:03:38.774202+00:00'
+  latest_version: 22.3.0
+libuser:
+  current_version: '0.64'
+  last_checked: '2026-12-06T08:03:24.722949+00:00'
+  latest_version: '0.64'
+libutempter:
+  current_version: 1.2.3
+  last_checked: '2026-12-06T08:03:54.691397+00:00'
+  latest_version: 1.2.3-alt1
+libverto:
+  current_version: 0.3.2
+  last_checked: '2026-12-06T08:03:52.089957+00:00'
+  latest_version: 0.3.2
+libvirt-glib:
+  current_version: 5.0.0
+  last_checked: '2026-12-06T08:03:30.134921+00:00'
+  latest_version: 5.0.0
+libxml++:
+  current_version: 5.6.1
+  last_checked: '2026-12-05T15:41:28.097758+00:00'
+  latest_version: 5.6.1
+libxml++-2.6:
+  current_version: 2.42.4
+  last_checked: '2026-12-06T08:03:27.410456+00:00'
+  latest_version: 5.6.1
+linphone:
+  current_version: 5.3.38
+  last_checked: '2026-12-05T15:41:31.514850+00:00'
+  latest_version: 6.2.5
+lldpd:
+  current_version: 1.0.23
+  last_checked: '2026-12-06T08:03:42.217600+00:00'
+  latest_version: 1.0.23
+logstalgia:
+  current_version: 1.1.5
+  last_checked: '2026-12-06T08:03:21.530674+00:00'
+  latest_version: 1.1.5
+lua-cmsgpack:
+  current_version: 0.4.0
+  last_checked: '2026-12-06T08:03:57.672468+00:00'
+  latest_version: 0.4.0
+lua-luatz:
+  current_version: 0.4.1
+  last_checked: '2026-12-06T08:04:00.269418+00:00'
+lua-redis:
+  current_version: 2.0.4
+  last_checked: '2026-12-06T08:03:36.893089+00:00'
+  latest_version: 2.0.4
+lua-resty-lock:
+  current_version: '0.09'
+  last_checked: '2026-12-06T08:03:38.178925+00:00'
+mate-applets:
+  current_version: 1.28.1
+  last_checked: '2026-12-06T08:03:46.360598+00:00'
+  latest_version: 1.28.1
+mate-calc:
+  current_version: 1.28.0
+  last_checked: '2026-12-06T08:03:44.168117+00:00'
+  latest_version: 1.28.0
+mate-icon-theme-faenza:
+  current_version: 1.20.0
+  last_checked: '2026-12-06T08:03:36.366140+00:00'
+  latest_version: 1.20.0
+mate-indicator-applet:
+  current_version: 1.28.0
+  last_checked: '2026-12-06T08:03:42.895582+00:00'
+  latest_version: 1.28.0
+mate-power-manager:
+  current_version: 1.28.1
+  last_checked: '2026-12-06T08:03:22.490115+00:00'
+  latest_version: 1.28.1
+mate-screensaver:
+  current_version: 1.28.0
+  last_checked: '2026-12-06T08:03:31.835942+00:00'
+  latest_version: 1.28.1
+md5ha1:
+  current_version: 0_git20171202
+  last_checked: '2026-12-05T15:41:30.639442+00:00'
+mediastreamer2:
+  current_version: 5.3.112
+  last_checked: '2026-12-05T15:41:28.897664+00:00'
+meson:
+  current_version: 1.12.1
+  last_checked: '2026-12-06T08:03:53.541753+00:00'
+  latest_version: 1.12.1
+minidlna:
+  current_version: 1.3.3
+  last_checked: '2026-12-06T08:03:24.722654+00:00'
+  latest_version: 1.3.3
+minissdpd:
+  current_version: 1.6.0
+  last_checked: '2026-12-06T08:03:37.178078+00:00'
+  latest_version: 1.6.0
+miniupnpc:
+  current_version: 2.3.5
+  last_checked: '2026-12-06T08:03:36.175195+00:00'
+  latest_version: 2.3.5
+mktorrent:
+  current_version: '1.1'
+  last_checked: '2026-12-06T08:03:16.469704+00:00'
+  latest_version: '1.1'
+mktorrent-borg:
+  current_version: 0.9.9
+  last_checked: '2026-12-05T15:41:27.324874+00:00'
+mkvtoolnix:
+  current_version: '104.0'
+  last_checked: '2026-12-06T08:03:46.198517+00:00'
+  latest_version: '104.0'
+monitoring-plugins:
+  current_version: 3.0.3
+  last_checked: '2026-12-05T15:41:35.834164+00:00'
+  latest_version: 3.0.3
+moreutils:
+  current_version: '0.70'
+  last_checked: '2026-12-06T08:03:17.231718+00:00'
+  latest_version: '0.70'
+mosh:
+  current_version: 1.4.0
+  last_checked: '2026-12-06T08:03:49.029829+00:00'
+  latest_version: 1.4.0
+multitail:
+  current_version: 7.1.6
+  last_checked: '2026-12-06T08:03:37.841808+00:00'
+  latest_version: 7.1.6
+nanomsg:
+  current_version: 1.3.0
+  last_checked: '2026-12-06T08:03:32.051619+00:00'
+  latest_version: 1.3.0
+nbsdgames:
+  current_version: 6.0.3
+  last_checked: '2026-12-05T15:41:32.306179+00:00'
+  latest_version: 6.0.3
+netsed:
+  current_version: '1.4'
+  last_checked: '2026-12-05T15:41:30.274362+00:00'
+  latest_version: '1.4'
+nftables:
+  current_version: 1.1.7
+  last_checked: '2026-12-06T08:03:47.317263+00:00'
+  latest_version: 0.3.0
+nghttp2:
+  current_version: 1.71.0
+  last_checked: '2026-12-06T08:03:50.993133+00:00'
+  latest_version: 1.71.0
+ngrep:
+  current_version: 1.49.0
+  last_checked: '2026-12-06T08:03:50.075420+00:00'
+  latest_version: 1.49.0
+notus-scanner:
+  current_version: 23.0.1
+  last_checked: '2026-12-06T08:03:28.942858+00:00'
+  latest_version: 23.0.1
+nx-libs:
+  current_version: 3.5.99.27
+  last_checked: '2026-12-05T15:41:35.839450+00:00'
+  latest_version: 3.5.99.27
+oath-toolkit:
+  current_version: 2.6.15
+  last_checked: '2026-12-06T08:03:45.466208+00:00'
+  latest_version: 2.6.15
+obs-studio:
+  current_version: 32.2.2
+  last_checked: '2026-12-06T08:03:17.665258+00:00'
+  latest_version: 33.0.3
+ofono:
+  current_version: '2.19'
+  last_checked: '2026-12-06T08:03:17.241399+00:00'
+  latest_version: '2.19'
+oniguruma:
+  current_version: 6.9.10
+  last_checked: '2026-12-06T08:03:51.227667+00:00'
+  latest_version: 6.9.10
+openal-soft:
+  current_version: 1.25.2
+  last_checked: '2026-12-06T08:03:16.433948+00:00'
+  latest_version: 1.25.2
+openconnect:
+  current_version: '9.21'
+  last_checked: '2026-12-06T08:03:15.306105+00:00'
+  latest_version: '9.21'
+openjpeg:
+  current_version: 2.5.4
+  last_checked: '2026-12-06T08:03:48.261268+00:00'
+  latest_version: 2.5.4
+openscap:
+  current_version: 1.4.6
+  last_checked: '2026-12-06T08:03:33.171890+00:00'
+  latest_version: 0.6.0
+openscap-daemon:
+  current_version: 0.1.10
+  last_checked: '2026-12-05T15:41:27.981861+00:00'
+openvas-scanner:
+  current_version: 23.52.14
+  last_checked: '2026-12-06T08:03:32.116820+00:00'
+  latest_version: 23.53.1
+openvas-smb:
+  current_version: 22.5.10
+  last_checked: '2026-12-06T08:03:18.778658+00:00'
+  latest_version: 22.5.10
+openwsman:
+  current_version: 2.8.1
+  last_checked: '2026-12-05T15:41:28.996317+00:00'
+  latest_version: 2.8.1
+opus:
+  current_version: 1.6.1
+  last_checked: '2026-12-06T08:03:47.532647+00:00'
+  latest_version: 0.4.0
+ortp:
+  current_version: 5.4.60
+  last_checked: '2026-12-06T08:03:53.046899+00:00'
+  latest_version: 5.4.130
+ospd-openvas:
+  current_version: 22.10.6
+  last_checked: '2026-12-06T08:03:33.982183+00:00'
+  latest_version: 22.10.6
+ossec-hids:
+  current_version: 4.5.0
+  last_checked: '2026-12-06T08:03:21.835510+00:00'
+  latest_version: _09
+ossec-hids-agent:
+  current_version: 4.5.0
+  last_checked: '2026-12-06T08:03:41.600499+00:00'
+ossec-hids-local:
+  current_version: 4.5.0
+  last_checked: '2026-12-06T08:03:21.274377+00:00'
+ossec-hids-server:
+  current_version: 4.5.0
+  last_checked: '2026-12-06T08:03:40.012649+00:00'
+p910nd:
+  current_version: '0.97'
+  last_checked: '2026-12-05T15:41:30.787660+00:00'
+  latest_version: '0.97'
+patchwork:
+  current_version: 3.2.1
+  last_checked: '2026-12-06T08:03:40.257047+00:00'
+pdfcrack:
+  current_version: '0.21'
+  last_checked: '2026-12-05T15:41:35.343826+00:00'
+  latest_version: '0.21'
+perl-algorithm-diff:
+  current_version: '1.201'
+  last_checked: '2026-12-06T08:03:46.800159+00:00'
+  latest_version: '1.1903'
+perl-appconfig:
+  current_version: '1.71'
+  last_checked: '2026-12-06T08:03:42.404619+00:00'
+  latest_version: '1.71'
+perl-astro-suntime:
+  current_version: '0.06'
+  last_checked: '2026-12-06T08:03:57.196779+00:00'
+  latest_version: '0.06'
+perl-authen-radius:
+  current_version: '0.37'
+  last_checked: '2026-12-06T08:03:24.606561+00:00'
+  latest_version: '0.37'
+perl-autobox:
+  current_version: 3.0.2
+  last_checked: '2026-12-05T15:41:26.657238+00:00'
+  latest_version: 3.0.2
+perl-autovivification:
+  current_version: '0.18'
+  last_checked: '2026-12-06T08:03:44.414362+00:00'
+  latest_version: '0.18'
+perl-b-hooks-endofscope:
+  current_version: '0.28'
+  last_checked: '2026-12-06T08:03:56.871227+00:00'
+  latest_version: '0.28'
+perl-bind-config-parser:
+  current_version: '0.01'
+  last_checked: '2026-12-06T08:03:58.539429+00:00'
+perl-business-isbn:
+  current_version: '3.014'
+  last_checked: '2026-12-06T08:03:21.084671+00:00'
+  latest_version: '3.014'
+perl-business-isbn-data:
+  current_version: '20261128.001'
+  last_checked: '2026-12-06T08:03:27.438518+00:00'
+  latest_version: '20261128.001'
+perl-business-ismn:
+  current_version: '1.205'
+  last_checked: '2026-12-06T08:03:23.350960+00:00'
+  latest_version: '1.205'
+perl-business-issn:
+  current_version: '1.008'
+  last_checked: '2026-12-06T08:03:30.065184+00:00'
+  latest_version: '1.008'
+perl-cairo:
+  current_version: '1.109'
+  last_checked: '2026-12-06T08:03:30.239515+00:00'
+  latest_version: 0.13.12.0
+perl-capture-tiny:
+  current_version: '0.50'
+  last_checked: '2026-12-06T08:03:56.549986+00:00'
+  latest_version: '0.50'
+perl-carp-assert:
+  current_version: '0.22'
+  last_checked: '2026-12-06T08:03:16.858668+00:00'
+  latest_version: '0.22'
+perl-cisco-copyconfig:
+  current_version: '1.4'
+  last_checked: '2026-12-06T08:04:00.432778+00:00'
+perl-class-dbi:
+  current_version: 3.0.17
+  last_checked: '2026-12-06T08:03:20.266918+00:00'
+  latest_version: 3.0.17
+perl-class-factory-util:
+  current_version: '1.7'
+  last_checked: '2026-12-06T08:03:19.493443+00:00'
+  latest_version: '1.7'
+perl-class-load-xs:
+  current_version: '0.10'
+  last_checked: '2026-12-06T08:03:39.873484+00:00'
+  latest_version: '0.10'
+perl-class-method-modifiers:
+  current_version: '2.15'
+  last_checked: '2026-12-06T08:03:47.531186+00:00'
+  latest_version: '2.15'
+perl-class-methodmaker:
+  current_version: '2.25'
+  last_checked: '2026-12-06T08:03:45.539203+00:00'
+  latest_version: '2.25'
+perl-class-trigger:
+  current_version: '0.15'
+  last_checked: '2026-12-06T08:03:31.616029+00:00'
+  latest_version: '0.15'
+perl-class-xsaccessor:
+  current_version: '1.19'
+  last_checked: '2026-12-06T08:03:22.507977+00:00'
+  latest_version: '1.19'
+perl-conf-libconfig:
+  current_version: 1.1.2
+  last_checked: '2026-12-05T15:41:25.912875+00:00'
+  latest_version: 1.1.2
+perl-config-any:
+  current_version: '0.33'
+  last_checked: '2026-12-06T08:03:44.723289+00:00'
+  latest_version: '0.33'
+perl-config-autoconf:
+  current_version: '0.320'
+  last_checked: '2026-12-06T08:03:56.867952+00:00'
+  latest_version: '0.320'
+perl-config-tiny:
+  current_version: '2.30'
+  last_checked: '2026-12-06T08:03:39.195126+00:00'
+  latest_version: '2.30'
+perl-constant-defer:
+  current_version: '6'
+  last_checked: '2026-12-05T15:41:31.826175+00:00'
+  latest_version: '6'
+perl-control-x10:
+  current_version: '2.09'
+  last_checked: '2026-12-06T08:03:56.007531+00:00'
+  latest_version: '2.09'
+perl-convert-asn1:
+  current_version: '0.37'
+  last_checked: '2026-12-06T08:03:50.334702+00:00'
+  latest_version: '0.37'
+perl-cpan-changes:
+  current_version: '0.500005'
+  last_checked: '2026-12-05T15:41:34.393136+00:00'
+  latest_version: '0.500005'
+perl-cpanel-json-xs:
+  current_version: '4.83'
+  last_checked: '2026-12-06T08:03:52.244629+00:00'
+  latest_version: '4.83'
+perl-crypt-cast5:
+  current_version: '0.05'
+  last_checked: '2026-12-06T08:04:00.347102+00:00'
+perl-crypt-cbc:
+  current_version: '3.07'
+  last_checked: '2026-12-06T08:03:40.607403+00:00'
+  latest_version: '3.07'
+perl-crypt-openssl-dsa:
+  current_version: '0.20'
+  last_checked: '2026-12-06T08:03:31.251633+00:00'
+  latest_version: '0.20'
+perl-crypt-pbkdf2:
+  current_version: '0.261630'
+  last_checked: '2026-12-06T08:03:23.388680+00:00'
+  latest_version: '0.261630'
+perl-crypt-rc4:
+  current_version: '2.02'
+  last_checked: '2026-12-06T08:03:31.136283+00:00'
+  latest_version: '2.02'
+perl-dancer:
+  current_version: '1.3522'
+  last_checked: '2026-12-06T08:03:34.026287+00:00'
+  latest_version: '1.3522'
+perl-data-compare:
+  current_version: '1.29'
+  last_checked: '2026-12-06T08:03:20.957886+00:00'
+  latest_version: '1.29'
+perl-data-denter:
+  current_version: '0.15'
+  last_checked: '2026-12-06T08:03:30.752237+00:00'
+  latest_version: '0.15'
+perl-data-difflet:
+  current_version: '0.11'
+  last_checked: '2026-12-06T08:03:41.712202+00:00'
+  latest_version: '0.11'
+perl-data-dump:
+  current_version: '1.28'
+  last_checked: '2026-12-06T08:03:25.375959+00:00'
+  latest_version: '1.28'
+perl-data-hexdump:
+  current_version: '0.04'
+  last_checked: '2026-12-06T08:03:48.275307+00:00'
+  latest_version: '0.04'
+perl-data-validate-ip:
+  current_version: '0.31'
+  last_checked: '2026-12-05T15:41:34.326486+00:00'
+  latest_version: '0.31'
+perl-date-simple:
+  current_version: '3.03'
+  last_checked: '2026-12-06T08:03:26.196758+00:00'
+  latest_version: '3.03'
+perl-datetime-calendar-julian:
+  current_version: '0.108'
+  last_checked: '2026-12-06T08:03:20.689745+00:00'
+  latest_version: '0.108'
+perl-datetime-format-builder:
+  current_version: '0.83'
+  last_checked: '2026-12-06T08:03:44.541794+00:00'
+  latest_version: '0.83'
+perl-datetime-format-strptime:
+  current_version: '1.80'
+  last_checked: '2026-12-06T08:03:23.017224+00:00'
+  latest_version: '1.80'
+perl-db_file:
+  current_version: '1.860'
+  last_checked: '2026-12-06T08:03:45.218294+00:00'
+  latest_version: '1.861'
+perl-dbix-contextualfetch:
+  current_version: '1.03'
+  last_checked: '2026-12-06T08:03:15.509132+00:00'
+  latest_version: '1.03'
+perl-dbix-datasource:
+  current_version: '0.02'
+  last_checked: '2026-12-06T08:03:58.222181+00:00'
+perl-devel-globaldestruction:
+  current_version: '0.14'
+  last_checked: '2026-12-06T08:03:57.672598+00:00'
+  latest_version: '0.14'
+perl-devel-hide:
+  current_version: '0.0016'
+  last_checked: '2026-12-06T08:03:37.727176+00:00'
+perl-device-serialport:
+  current_version: '1.04'
+  last_checked: '2026-12-06T08:03:53.432950+00:00'
+  latest_version: '1.04'
+perl-digest-bubblebabble:
+  current_version: '0.02'
+  last_checked: '2026-12-06T08:03:47.223730+00:00'
+  latest_version: '0.02'
+perl-digest-perl-md5:
+  current_version: '1.91'
+  last_checked: '2026-12-06T08:03:26.222425+00:00'
+  latest_version: '1.91'
+perl-digest-sha3:
+  current_version: '1.05'
+  last_checked: '2026-12-06T08:03:17.133085+00:00'
+  latest_version: '1.05'
+perl-dist-checkconflicts:
+  current_version: '0.11'
+  last_checked: '2026-12-06T08:03:51.380541+00:00'
+  latest_version: '0.11'
+perl-email-abstract:
+  current_version: '3.010'
+  last_checked: '2026-12-05T15:41:27.495875+00:00'
+  latest_version: '3.010'
+perl-email-messageid:
+  current_version: '1.408'
+  last_checked: '2026-12-06T08:03:46.261862+00:00'
+  latest_version: '1.408'
+perl-email-mime:
+  current_version: '1.954'
+  last_checked: '2026-12-06T08:03:39.445038+00:00'
+  latest_version: '1.954'
+perl-email-mime-attachment-stripper:
+  current_version: '1.317'
+  last_checked: '2026-12-05T15:41:28.477977+00:00'
+  latest_version: '1.317'
+perl-email-mime-contenttype:
+  current_version: '1.028'
+  last_checked: '2026-12-06T08:03:21.160813+00:00'
+  latest_version: '1.028'
+perl-email-mime-encodings:
+  current_version: '1.317'
+  last_checked: '2026-12-06T08:03:39.084428+00:00'
+  latest_version: '1.317'
+perl-email-reply:
+  current_version: '1.204'
+  last_checked: '2026-12-05T15:41:34.538225+00:00'
+  latest_version: '1.204'
+perl-email-simple:
+  current_version: '2.218'
+  last_checked: '2026-12-06T08:03:31.082529+00:00'
+  latest_version: '2.218'
+perl-encode-eucjpascii:
+  current_version: '0.03'
+  last_checked: '2026-12-06T08:03:31.120944+00:00'
+  latest_version: '0.03'
+perl-encode-jis2k:
+  current_version: '0.05'
+  last_checked: '2026-12-06T08:03:32.799570+00:00'
+  latest_version: '0.05'
+perl-eval-closure:
+  current_version: '0.14'
+  last_checked: '2026-12-06T08:03:53.316288+00:00'
+  latest_version: '0.14'
+perl-extutils-depends:
+  current_version: '0.8002'
+  last_checked: '2026-12-06T08:03:22.063468+00:00'
+  latest_version: '0.8002'
+perl-extutils-libbuilder:
+  current_version: '0.09'
+  last_checked: '2026-12-06T08:03:35.893906+00:00'
+  latest_version: '0.09'
+perl-extutils-makemaker:
+  current_version: '7.78'
+  last_checked: '2026-12-05T15:41:35.392979+00:00'
+  latest_version: '7.78'
+perl-extutils-pkgconfig:
+  current_version: '1.16'
+  last_checked: '2026-12-06T08:03:49.755658+00:00'
+  latest_version: '1.16'
+perl-extutils-xsbuilder:
+  current_version: '0.28'
+  last_checked: '2026-12-05T15:41:32.031683+00:00'
+  latest_version: '0.28'
+perl-file-find-rule:
+  current_version: '0.35'
+  last_checked: '2026-12-06T08:03:29.584224+00:00'
+  latest_version: '0.35'
+perl-file-readbackwards:
+  current_version: '1.06'
+  last_checked: '2026-12-06T08:03:21.490727+00:00'
+  latest_version: '1.06'
+perl-file-remove:
+  current_version: '1.61'
+  last_checked: '2026-12-06T08:03:48.421207+00:00'
+  latest_version: '1.61'
+perl-file-which:
+  current_version: '1.27'
+  last_checked: '2026-12-06T08:03:56.050531+00:00'
+  latest_version: '1.27'
+perl-function-parameters:
+  current_version: '2.002006'
+  last_checked: '2026-12-06T08:03:33.901268+00:00'
+  latest_version: '2.002006'
+perl-functional-utility:
+  current_version: '1.02'
+  last_checked: '2026-12-06T08:03:20.612995+00:00'
+  latest_version: '1.02'
+perl-getopt-long-descriptive:
+  current_version: '0.117'
+  last_checked: '2026-12-05T15:41:34.566949+00:00'
+  latest_version: '0.117'
+perl-glib:
+  current_version: '1.3294'
+  last_checked: '2026-12-06T08:03:40.895231+00:00'
+  latest_version: 0.22.11
+perl-graph:
+  current_version: '0.9735'
+  last_checked: '2026-12-06T08:03:21.329145+00:00'
+  latest_version: '0.9'
+perl-graphviz:
+  current_version: '2.26'
+  last_checked: '2026-12-06T08:03:47.074598+00:00'
+  latest_version: 16.1.2
+perl-hash-merge:
+  current_version: '0.302'
+  last_checked: '2026-12-06T08:03:24.709947+00:00'
+  latest_version: '0.302'
+perl-hash-merge-simple:
+  current_version: '0.052'
+  last_checked: '2026-12-06T08:03:22.287973+00:00'
+  latest_version: '0.052'
+perl-hash-mostutils:
+  current_version: '1.07'
+  last_checked: '2026-12-06T08:03:16.657257+00:00'
+  latest_version: '1.07'
+perl-html-tableextract:
+  current_version: '2.15'
+  last_checked: '2026-12-05T15:41:29.140835+00:00'
+  latest_version: '2.15'
+perl-html-template:
+  current_version: '2.97'
+  last_checked: '2026-12-06T08:03:31.856937+00:00'
+  latest_version: 1.0.0
+perl-http-cache-transparent:
+  current_version: '1.4'
+  last_checked: '2026-12-06T08:03:25.306598+00:00'
+  latest_version: '1.4'
+perl-http-cookiejar:
+  current_version: '0.014'
+  last_checked: '2026-12-06T08:03:57.596135+00:00'
+  latest_version: '0.014'
+perl-http-server-simple:
+  current_version: '0.52'
+  last_checked: '2026-12-06T08:03:59.381076+00:00'
+  latest_version: '0.52'
+perl-http-server-simple-psgi:
+  current_version: '0.16'
+  last_checked: '2026-12-06T08:03:30.503463+00:00'
+  latest_version: '0.16'
+perl-i18n-langinfo-wide:
+  current_version: '9'
+  last_checked: '2026-12-06T08:03:58.089427+00:00'
+perl-ima-dbi:
+  current_version: '0.35'
+  last_checked: '2026-12-06T08:03:23.367538+00:00'
+  latest_version: '0.35'
+perl-import-into:
+  current_version: '1.002005'
+  last_checked: '2026-12-06T08:03:15.191588+00:00'
+  latest_version: '1.002005'
+perl-importer:
+  current_version: '0.026'
+  last_checked: '2026-12-06T08:03:49.909143+00:00'
+perl-io-gzip:
+  current_version: '0.20'
+  last_checked: '2026-12-06T08:03:45.443550+00:00'
+  latest_version: '0.20'
+perl-io-prompt-tiny:
+  current_version: '0.003'
+  last_checked: '2026-12-06T08:03:36.841279+00:00'
+  latest_version: '0.003'
+perl-io-sessiondata:
+  current_version: '1.03'
+  last_checked: '2026-12-05T15:41:29.317339+00:00'
+  latest_version: '1.03'
+perl-io-tty:
+  current_version: '1.31'
+  last_checked: '2026-12-06T08:03:49.383739+00:00'
+  latest_version: '1.31'
+perl-ipc-run:
+  current_version: '20260402.0'
+  last_checked: '2026-12-06T08:03:52.636922+00:00'
+  latest_version: '20260402.0'
+perl-json-maybexs:
+  current_version: '1.004008'
+  last_checked: '2026-12-06T08:03:51.638018+00:00'
+  latest_version: '1.004008'
+perl-ldap:
+  current_version: '0.68'
+  last_checked: '2026-12-06T08:03:58.089528+00:00'
+  latest_version: '0.68'
+perl-libapreq2:
+  current_version: '2.17'
+  last_checked: '2026-12-05T15:41:29.306518+00:00'
+  latest_version: '2.17'
+perl-libintl-perl:
+  current_version: '1.37'
+  last_checked: '2026-12-05T15:41:27.891828+00:00'
+  latest_version: '1.37'
+perl-lingua-en-numbers-ordinate:
+  current_version: '1.05'
+  last_checked: '2026-12-06T08:03:58.835953+00:00'
+perl-lingua-preferred:
+  current_version: 0.2.4
+  last_checked: '2026-12-06T08:03:32.970454+00:00'
+perl-lingua-translit:
+  current_version: '0.29'
+  last_checked: '2026-12-06T08:03:32.916420+00:00'
+  latest_version: '0.29'
+perl-linux-pid:
+  current_version: '0.04'
+  last_checked: '2026-12-05T15:41:26.390966+00:00'
+  latest_version: '0.04'
+perl-list-moreutils-xs:
+  current_version: '0.430'
+  last_checked: '2026-12-06T08:03:48.223931+00:00'
+  latest_version: '0.430'
+perl-log-dispatch-config:
+  current_version: '1.04'
+  last_checked: '2026-12-06T08:03:23.543421+00:00'
+  latest_version: '1.04'
+perl-log-dispatch-configurator-any:
+  current_version: '1.122640'
+  last_checked: '2026-12-06T08:03:16.772589+00:00'
+  latest_version: '1.122640'
+perl-log-log4perl:
+  current_version: '1.58'
+  last_checked: '2026-12-06T08:03:42.120337+00:00'
+  latest_version: '1.58'
+perl-lwp-useragent-determined:
+  current_version: '1.07'
+  last_checked: '2026-12-06T08:03:50.156723+00:00'
+  latest_version: '1.07'
+perl-mailtools:
+  current_version: '2.22'
+  last_checked: '2026-12-06T08:03:51.338287+00:00'
+  latest_version: 3.0.1
+perl-math-libm:
+  current_version: '1.00'
+  last_checked: '2026-12-05T15:41:28.874327+00:00'
+  latest_version: '1.00'
+perl-mime-base32:
+  current_version: '1.303'
+  last_checked: '2026-12-06T08:03:56.865552+00:00'
+  latest_version: '1.303'
+perl-mime-charset:
+  current_version: 1.013.1
+  last_checked: '2026-12-06T08:03:19.162602+00:00'
+  latest_version: 1.013.1
+perl-mime-lite:
+  current_version: '3.038'
+  last_checked: '2026-12-06T08:03:50.215524+00:00'
+  latest_version: '3.038'
+perl-module-build:
+  current_version: '0.4234'
+  last_checked: '2026-12-06T08:03:53.850120+00:00'
+  latest_version: '0.4234'
+perl-module-find:
+  current_version: '0.17'
+  last_checked: '2026-12-06T08:03:23.537007+00:00'
+  latest_version: '0.17'
+perl-module-implementation:
+  current_version: '0.09'
+  last_checked: '2026-12-06T08:03:47.905488+00:00'
+  latest_version: '0.09'
+perl-module-install:
+  current_version: '1.21'
+  last_checked: '2026-12-06T08:03:54.278899+00:00'
+  latest_version: '1.21'
+perl-module-runtime:
+  current_version: '0.018'
+  last_checked: '2026-12-06T08:03:52.637063+00:00'
+  latest_version: '0.018'
+perl-module-util:
+  current_version: '1.09'
+  last_checked: '2026-12-06T08:03:55.192084+00:00'
+  latest_version: '1.09'
+perl-mojolicious:
+  current_version: '9.54'
+  last_checked: '2026-12-06T08:03:23.328560+00:00'
+  latest_version: '9.54'
+perl-moose:
+  current_version: '2.4001'
+  last_checked: '2026-12-06T08:03:18.513462+00:00'
+  latest_version: '2.4001'
+perl-moox-types-mooselike:
+  current_version: '0.29'
+  last_checked: '2026-12-06T08:03:38.452903+00:00'
+  latest_version: '0.29'
+perl-mro-compat:
+  current_version: '0.15'
+  last_checked: '2026-12-06T08:03:57.916521+00:00'
+  latest_version: '0.15'
+perl-namespace-autoclean:
+  current_version: '0.31'
+  last_checked: '2026-12-06T08:03:57.271806+00:00'
+  latest_version: '0.31'
+perl-namespace-clean:
+  current_version: '0.27'
+  last_checked: '2026-12-06T08:03:49.269603+00:00'
+  latest_version: '0.27'
+perl-net-appliance-session:
+  current_version: '4.300005'
+  last_checked: '2026-12-06T08:03:30.237540+00:00'
+  latest_version: '4.300005'
+perl-net-cli-interact:
+  current_version: '2.400002'
+  last_checked: '2026-12-06T08:03:16.484390+00:00'
+  latest_version: '2.400002'
+perl-net-dns-sec:
+  current_version: '1.27'
+  last_checked: '2026-12-06T08:03:43.458549+00:00'
+  latest_version: '1.28'
+perl-net-iptrie:
+  current_version: '0.7'
+  last_checked: '2026-12-06T08:03:27.574609+00:00'
+  latest_version: '0.7'
+perl-net-irr:
+  current_version: '0.10'
+  last_checked: '2026-12-05T15:41:32.134414+00:00'
+  latest_version: '0.10'
+perl-net-patricia:
+  current_version: '1.24'
+  last_checked: '2026-12-05T15:41:26.606376+00:00'
+  latest_version: '1.24'
+perl-net-telnet:
+  current_version: '3.05'
+  last_checked: '2026-12-06T08:03:54.161042+00:00'
+  latest_version: 0.2.0
+perl-number-compare:
+  current_version: '0.03'
+  last_checked: '2026-12-06T08:03:36.841456+00:00'
+  latest_version: '0.03'
+perl-number-format:
+  current_version: '1.79'
+  last_checked: '2026-12-05T15:41:25.914493+00:00'
+  latest_version: '1.79'
+perl-ole-storage_lite:
+  current_version: '0.24'
+  last_checked: '2026-12-06T08:03:43.920015+00:00'
+  latest_version: '0.23'
+perl-package-anon:
+  current_version: '0.05'
+  last_checked: '2026-12-06T08:03:47.357122+00:00'
+  latest_version: '0.05'
+perl-package-deprecationmanager:
+  current_version: '0.18'
+  last_checked: '2026-12-06T08:03:54.970035+00:00'
+  latest_version: '0.18'
+perl-package-stash:
+  current_version: '0.40'
+  last_checked: '2026-12-06T08:03:47.984944+00:00'
+  latest_version: '0.40'
+perl-package-stash-xs:
+  current_version: '0.32'
+  last_checked: '2026-12-06T08:03:49.927820+00:00'
+  latest_version: '0.32'
+perl-package-variant:
+  current_version: '1.003002'
+  last_checked: '2026-12-06T08:03:36.458275+00:00'
+  latest_version: '1.003002'
+perl-pango:
+  current_version: '1.227'
+  last_checked: '2026-12-05T15:41:33.417041+00:00'
+  latest_version: 0.22.9
+perl-parallel-forkmanager:
+  current_version: '2.04'
+  last_checked: '2026-12-06T08:03:55.835181+00:00'
+  latest_version: '2.04'
+perl-params-classify:
+  current_version: '0.015'
+  last_checked: '2026-12-06T08:03:50.840313+00:00'
+  latest_version: '0.015'
+perl-path-class:
+  current_version: '0.37'
+  last_checked: '2026-12-06T08:03:52.234419+00:00'
+  latest_version: '0.37'
+perl-path-tiny:
+  current_version: '0.150'
+  last_checked: '2026-12-06T08:03:51.249300+00:00'
+  latest_version: '0.150'
+perl-pathtools:
+  current_version: '3.75'
+  last_checked: '2026-12-06T08:03:48.922502+00:00'
+  latest_version: 0.1.2
+perl-perlio-locale:
+  current_version: '0.10'
+  last_checked: '2026-12-05T15:41:26.947008+00:00'
+  latest_version: '0.10'
+perl-php-serialization:
+  current_version: '0.34'
+  last_checked: '2026-12-06T08:03:47.924840+00:00'
+  latest_version: '0.34'
+perl-pod-cpandoc:
+  current_version: '0.16'
+  last_checked: '2026-12-06T08:03:58.493167+00:00'
+perl-probe-perl:
+  current_version: '0.03'
+  last_checked: '2026-12-06T08:03:49.134705+00:00'
+  latest_version: '0.03'
+perl-provide:
+  current_version: '0.03'
+  last_checked: '2026-12-06T08:03:20.009175+00:00'
+  latest_version: '0.03'
+perl-regexp-tr:
+  current_version: '0.05'
+  last_checked: '2026-12-06T08:03:28.736506+00:00'
+  latest_version: '0.05'
+perl-set-object:
+  current_version: '1.43'
+  last_checked: '2026-12-06T08:03:45.984770+00:00'
+  latest_version: '1.43'
+perl-snmp:
+  current_version: '5.0404'
+  last_checked: '2026-12-05T15:41:34.327626+00:00'
+  latest_version: 1.4.1
+perl-soap-lite:
+  current_version: '1.27'
+  last_checked: '2026-12-05T15:41:26.345746+00:00'
+  latest_version: '1.27'
+perl-sort-key:
+  current_version: '1.33'
+  last_checked: '2026-12-06T08:03:19.458026+00:00'
+  latest_version: '1.33'
+perl-spiffy:
+  current_version: '0.46'
+  last_checked: '2026-12-06T08:03:35.580918+00:00'
+  latest_version: '0.46'
+perl-spreadsheet-parseexcel:
+  current_version: '0.66'
+  last_checked: '2026-12-06T08:03:40.811467+00:00'
+  latest_version: '0.66'
+perl-sql-translator:
+  current_version: '1.66'
+  last_checked: '2026-12-06T08:03:15.463424+00:00'
+  latest_version: '1.66'
+perl-statistics-descriptive:
+  current_version: '3.0801'
+  last_checked: '2026-12-05T15:41:29.612627+00:00'
+  latest_version: '3.0801'
+perl-sub-exporter-progressive:
+  current_version: '0.001013'
+  last_checked: '2026-12-06T08:03:54.591825+00:00'
+  latest_version: '0.001013'
+perl-sub-identify:
+  current_version: '0.14'
+  last_checked: '2026-12-06T08:03:50.499929+00:00'
+  latest_version: '0.14'
+perl-sub-name:
+  current_version: '0.28'
+  last_checked: '2026-12-06T08:03:48.777964+00:00'
+  latest_version: '0.28'
+perl-sys-mmap:
+  current_version: '0.21'
+  last_checked: '2026-12-06T08:03:54.631374+00:00'
+  latest_version: '0.21'
+perl-sys-syslog:
+  current_version: '0.36'
+  last_checked: '2026-12-06T08:03:34.032934+00:00'
+  latest_version: '0.36'
+perl-sys-virt:
+  current_version: 12.9.0
+  last_checked: '2026-12-05T15:41:35.744003+00:00'
+  latest_version: 12.9.0
+perl-task-weaken:
+  current_version: '1.06'
+  last_checked: '2026-12-06T08:03:38.156669+00:00'
+  latest_version: '1.06'
+perl-template-toolkit:
+  current_version: '3.106'
+  last_checked: '2026-12-06T08:03:30.209665+00:00'
+  latest_version: '3.106'
+perl-term-progressbar:
+  current_version: '2.23'
+  last_checked: '2026-12-06T08:03:46.475385+00:00'
+perl-term-readpassword:
+  current_version: '0.11'
+  last_checked: '2026-12-06T08:03:19.237297+00:00'
+  latest_version: '0.11'
+perl-term-size:
+  current_version: '0.211'
+  last_checked: '2026-12-05T15:41:32.559438+00:00'
+  latest_version: '0.211'
+perl-test-base:
+  current_version: '0.89'
+  last_checked: '2026-12-06T08:03:34.427614+00:00'
+  latest_version: '0.89'
+perl-test-differences:
+  current_version: '0.73'
+  last_checked: '2026-12-06T08:03:47.082059+00:00'
+  latest_version: '0.73'
+perl-test-easy:
+  current_version: '1.11'
+  last_checked: '2026-12-06T08:03:34.976107+00:00'
+  latest_version: '1.11'
+perl-test-failwarnings:
+  current_version: '0.008'
+  last_checked: '2026-12-06T08:03:54.942032+00:00'
+  latest_version: '0.008'
+perl-test-harness:
+  current_version: '3.52'
+  last_checked: '2026-12-06T08:03:50.805640+00:00'
+  latest_version: '3.52'
+perl-test-mockrandom:
+  current_version: '1.01'
+  last_checked: '2026-12-06T08:03:51.561925+00:00'
+  latest_version: '1.01'
+perl-test-most:
+  current_version: '0.42'
+  last_checked: '2026-12-06T08:03:32.108522+00:00'
+  latest_version: '0.42'
+perl-test-output:
+  current_version: '1.036'
+  last_checked: '2026-12-06T08:03:55.836754+00:00'
+  latest_version: '1.036'
+perl-test-postgresql:
+  current_version: '1.29'
+  last_checked: '2026-12-06T08:03:23.041033+00:00'
+  latest_version: '1.29'
+perl-test-script:
+  current_version: '1.31'
+  last_checked: '2026-12-06T08:03:55.555558+00:00'
+  latest_version: '1.31'
+perl-test-simple:
+  current_version: '1.302226'
+  last_checked: '2026-12-06T08:03:55.170064+00:00'
+  latest_version: '1.302226'
+perl-test-taint:
+  current_version: '1.08'
+  last_checked: '2026-12-06T08:03:52.849404+00:00'
+  latest_version: '1.08'
+perl-test-weaken:
+  current_version: '3.022000'
+  last_checked: '2026-12-06T08:03:44.701973+00:00'
+  latest_version: '3.022000'
+perl-test-yaml:
+  current_version: '1.07'
+  last_checked: '2026-12-06T08:03:42.908341+00:00'
+  latest_version: '1.07'
+perl-text-bibtex:
+  current_version: '1.00'
+  last_checked: '2026-12-06T08:03:41.211076+00:00'
+  latest_version: '1.00'
+perl-text-csv_xs:
+  current_version: '1.65'
+  last_checked: '2026-12-06T08:03:17.389150+00:00'
+  latest_version: '1.65'
+perl-text-diff:
+  current_version: '1.46'
+  last_checked: '2026-12-06T08:03:18.304121+00:00'
+  latest_version: 0.0.5
+perl-text-glob:
+  current_version: '0.11'
+  last_checked: '2026-12-06T08:03:29.978548+00:00'
+  latest_version: '0.11'
+perl-text-roman:
+  current_version: '3.5'
+  last_checked: '2026-12-06T08:03:41.752032+00:00'
+  latest_version: '3.5'
+perl-throwable:
+  current_version: '1.001'
+  last_checked: '2026-12-05T15:41:34.727445+00:00'
+  latest_version: '1.001'
+perl-tie-cycle:
+  current_version: '1.233'
+  last_checked: '2026-12-06T08:03:18.486029+00:00'
+  latest_version: '1.233'
+perl-tie-hash-method:
+  current_version: '0.02'
+  last_checked: '2026-12-06T08:03:59.251182+00:00'
+  latest_version: '0.02'
+perl-tie-ixhash:
+  current_version: '1.23'
+  last_checked: '2026-12-06T08:03:36.144185+00:00'
+  latest_version: '1.23'
+perl-time-local:
+  current_version: '1.35'
+  last_checked: '2026-12-06T08:03:22.314225+00:00'
+  latest_version: '1.2300'
+perl-timedate:
+  current_version: '2.35'
+  last_checked: '2026-12-06T08:03:50.156938+00:00'
+  latest_version: '4052.112'
+perl-try-tiny:
+  current_version: '0.32'
+  last_checked: '2026-12-06T08:03:52.083881+00:00'
+  latest_version: '0.32'
+perl-type-tiny:
+  current_version: '2.010001'
+  last_checked: '2026-12-06T08:03:49.125989+00:00'
+  latest_version: '2.010001'
+perl-unicode-collate:
+  current_version: '1.31'
+  last_checked: '2026-12-06T08:03:19.138583+00:00'
+  latest_version: '1.31'
+perl-unicode-linebreak:
+  current_version: '2019.001'
+  last_checked: '2026-12-06T08:03:19.380415+00:00'
+  latest_version: 0.1.5
+perl-universal-moniker:
+  current_version: '0.08'
+  last_checked: '2026-12-06T08:03:22.531801+00:00'
+  latest_version: '0.08'
+perl-variable-magic:
+  current_version: '0.65'
+  last_checked: '2026-12-06T08:03:56.580074+00:00'
+  latest_version: '0.65'
+perl-x10:
+  current_version: '0.04'
+  last_checked: '2026-12-06T08:03:53.221878+00:00'
+  latest_version: '0.04'
+perl-xml-libxml-simple:
+  current_version: '1.01'
+  last_checked: '2026-12-06T08:03:33.614584+00:00'
+  latest_version: '1.01'
+perl-xml-namespacesupport:
+  current_version: '1.12'
+  last_checked: '2026-12-06T08:03:50.620994+00:00'
+perl-xml-treepp:
+  current_version: '0.43'
+  last_checked: '2026-12-06T08:03:30.415302+00:00'
+  latest_version: '0.43'
+perl-xml-twig:
+  current_version: '3.55'
+  last_checked: '2026-12-06T08:03:45.656067+00:00'
+  latest_version: '3.55'
+perl-xml-writer:
+  current_version: '0.900'
+  last_checked: '2026-12-06T08:03:40.345939+00:00'
+  latest_version: '0.900'
+perl-yaml:
+  current_version: '1.321'
+  last_checked: '2026-12-06T08:03:55.209479+00:00'
+  latest_version: 1.1.2
+perl-yaml-tiny:
+  current_version: '1.76'
+  last_checked: '2026-12-06T08:03:50.062210+00:00'
+  latest_version: '1.76'
+pg-gvm:
+  current_version: 22.6.19
+  last_checked: '2026-12-06T08:03:40.325049+00:00'
+pg_activity:
+  current_version: 3.6.2
+  last_checked: '2026-12-06T08:03:37.356356+00:00'
+  latest_version: 3.6.2
+pgbouncer:
+  current_version: 1.26.1
+  last_checked: '2026-12-06T08:03:43.914557+00:00'
+  latest_version: 1.26.1
+picom:
+  current_version: '13'
+  last_checked: '2026-12-06T08:03:28.467034+00:00'
+  latest_version: '13'
+pixiewps:
+  current_version: 1.4.2
+  last_checked: '2026-12-05T15:41:31.166868+00:00'
+  latest_version: 1.4.2
+plog:
+  current_version: 1.1.11
+  last_checked: '2026-12-06T08:03:38.218663+00:00'
+  latest_version: 1.1.11
+podofo:
+  current_version: 1.1.2
+  last_checked: '2026-12-06T08:03:16.129540+00:00'
+  latest_version: 1.1.3
+postfix-stats:
+  current_version: '1.6'
+  last_checked: '2026-12-06T08:03:40.277640+00:00'
+potrace:
+  current_version: '1.16'
+  last_checked: '2026-12-06T08:03:38.081952+00:00'
+  latest_version: '1.16'
+prosody:
+  current_version: 13.0.8
+  last_checked: '2026-12-06T08:03:18.397847+00:00'
+  latest_version: 13.0.8
+proxychains-ng:
+  current_version: '4.18'
+  last_checked: '2026-12-06T08:03:54.371353+00:00'
+  latest_version: '4.18'
+psutils:
+  current_version: '1.17'
+  last_checked: '2026-12-06T08:03:40.902713+00:00'
+  latest_version: 3.3.17
+ptcpdump:
+  current_version: 0.38.0
+  last_checked: '2026-12-05T15:41:35.513729+00:00'
+  latest_version: 0.38.0
+pwclient:
+  current_version: 2.10.0
+  last_checked: '2026-12-06T08:03:38.640271+00:00'
+  latest_version: 2.11.0
+py3-acme:
+  current_version: 5.9.0
+  last_checked: '2026-12-06T08:04:00.169255+00:00'
+py3-aiofiles:
+  current_version: 25.1.0
+  last_checked: '2026-12-06T08:03:31.981587+00:00'
+  latest_version: 25.1.0
+py3-aiohttp:
+  current_version: 3.14.5
+  last_checked: '2026-12-06T08:03:22.061231+00:00'
+  latest_version: 3.14.5
+py3-apache-libcloud:
+  current_version: 3.9.1
+  last_checked: '2026-12-06T08:03:20.046941+00:00'
+py3-apsw:
+  current_version: 3.53.4.0
+  last_checked: '2026-12-05T15:41:29.823226+00:00'
+  latest_version: 3.54.1.0
+py3-async_generator:
+  current_version: '1.10'
+  last_checked: '2026-12-06T08:03:31.664459+00:00'
+  latest_version: '1.10'
+py3-augeas:
+  current_version: 1.2.0
+  last_checked: '2026-12-06T08:03:17.327212+00:00'
+  latest_version: 1.2.0
+py3-bcrypt:
+  current_version: 5.0.0
+  last_checked: '2026-12-06T08:03:23.557909+00:00'
+  latest_version: 0.19.3
+py3-characteristic:
+  current_version: 14.3.0
+  last_checked: '2026-12-06T08:03:45.468040+00:00'
+  latest_version: 14.3.0
+py3-colorful:
+  current_version: 0.5.8
+  last_checked: '2026-12-06T08:03:16.023635+00:00'
+py3-cx_freeze:
+  current_version: 8.6.4
+  last_checked: '2026-12-06T08:03:16.353014+00:00'
+  latest_version: 8.7.4
+py3-decorator:
+  current_version: 5.3.2
+  last_checked: '2026-12-06T08:03:35.264222+00:00'
+  latest_version: 5.3.2
+py3-dialog:
+  current_version: 3.5.3
+  last_checked: '2026-12-06T08:03:15.354870+00:00'
+py3-dicttoxml:
+  current_version: 1.7.16
+  last_checked: '2026-12-06T08:03:42.036363+00:00'
+  latest_version: 1.7.16
+py3-dnspython:
+  current_version: 2.8.0
+  last_checked: '2026-12-06T08:03:52.212066+00:00'
+py3-docker-py:
+  current_version: 7.2.0
+  last_checked: '2026-12-06T08:03:42.156049+00:00'
+py3-evtx:
+  current_version: 0.8.0
+  last_checked: '2026-12-06T08:03:15.054998+00:00'
+  latest_version: 0.8.1
+py3-extras:
+  current_version: 1.0.0
+  last_checked: '2026-12-06T08:03:49.001904+00:00'
+  latest_version: 1.0.0
+py3-fixtures:
+  current_version: 4.3.2
+  last_checked: '2026-12-06T08:03:53.435972+00:00'
+py3-freeze-core:
+  current_version: 0.8.1
+  last_checked: '2026-12-06T08:03:20.561884+00:00'
+py3-funcsigs:
+  current_version: 1.0.2
+  last_checked: '2026-12-06T08:03:56.928872+00:00'
+  latest_version: 1.0.2
+py3-gettext:
+  current_version: '5.0'
+  last_checked: '2026-12-06T08:03:41.327266+00:00'
+  latest_version: 2.1.0
+py3-gvm:
+  current_version: 27.0.2
+  last_checked: '2026-12-06T08:04:00.154480+00:00'
+py3-hatch-fancy-pypi-readme:
+  current_version: 25.1.0
+  last_checked: '2026-12-06T08:04:00.462661+00:00'
+py3-idna:
+  current_version: '3.20'
+  last_checked: '2026-12-06T08:03:48.404546+00:00'
+  latest_version: 1.1.0
+py3-idna-ssl:
+  current_version: 1.1.0
+  last_checked: '2026-12-06T08:03:38.211162+00:00'
+  latest_version: 1.1.0
+py3-ipaddress:
+  current_version: 1.0.23
+  last_checked: '2026-12-06T08:03:31.937046+00:00'
+  latest_version: 1.0.23
+py3-josepy:
+  current_version: 2.3.0
+  last_checked: '2026-12-06T08:03:30.996233+00:00'
+  latest_version: 2.3.0
+py3-jsonrpclib:
+  current_version: 0.4.3.2
+  last_checked: '2026-12-06T08:03:18.577981+00:00'
+  latest_version: '0.13'
+py3-jsonschema:
+  current_version: 4.26.0
+  last_checked: '2026-12-06T08:03:46.175631+00:00'
+py3-librtmp:
+  current_version: 0.3.0
+  last_checked: '2026-12-06T08:03:58.717247+00:00'
+py3-libvirt:
+  current_version: 12.9.0
+  last_checked: '2026-12-06T08:03:59.499202+00:00'
+py3-livereload:
+  current_version: 2.7.1
+  last_checked: '2026-12-06T08:03:16.118535+00:00'
+py3-livestream:
+  current_version: 2.1.0
+  last_checked: '2026-12-05T15:41:27.338206+00:00'
+  latest_version: 2.1.1
+py3-lxml:
+  current_version: 6.2.1
+  last_checked: '2026-12-06T08:03:53.871207+00:00'
+  latest_version: 6.2.1
+py3-netifaces:
+  current_version: 0.11.0
+  last_checked: '2026-12-06T08:03:19.988614+00:00'
+  latest_version: 0.11.0
+py3-netmiko:
+  current_version: 4.8.0
+  last_checked: '2026-12-05T15:41:34.880421+00:00'
+  latest_version: 4.8.0
+py3-numpy:
+  current_version: 2.5.5
+  last_checked: '2026-12-06T08:03:33.982335+00:00'
+py3-olefile:
+  current_version: '0.47'
+  last_checked: '2026-12-06T08:03:52.696253+00:00'
+py3-opengl:
+  current_version: 3.1.10
+  last_checked: '2026-12-06T08:03:28.780478+00:00'
+  latest_version: 3.1.10
+py3-pam:
+  current_version: 2.1.1
+  last_checked: '2026-12-05T15:41:32.059500+00:00'
+  latest_version: 2.1.1
+py3-pathtools:
+  current_version: 0.1.2
+  last_checked: '2026-12-06T08:03:32.442240+00:00'
+  latest_version: 0.1.2
+py3-pbr:
+  current_version: 7.1.3
+  last_checked: '2026-12-06T08:03:56.007725+00:00'
+  latest_version: 1.1.1
+py3-pefile:
+  current_version: 2024.8.26
+  last_checked: '2026-12-06T08:03:56.127622+00:00'
+py3-pexpect:
+  current_version: '4.9'
+  last_checked: '2026-12-06T08:03:54.371218+00:00'
+  latest_version: '4.9'
+py3-pontos:
+  current_version: 26.6.0
+  last_checked: '2026-12-06T08:03:29.034113+00:00'
+  latest_version: 26.9.2
+py3-psutil:
+  current_version: 7.2.2
+  last_checked: '2026-12-06T08:03:54.984665+00:00'
+  latest_version: 5.4.0
+py3-ptyprocess:
+  current_version: 0.7.0
+  last_checked: '2026-12-06T08:03:55.194553+00:00'
+  latest_version: 0.5.0
+py3-pymsteams:
+  current_version: 0.2.5
+  last_checked: '2026-12-05T15:41:29.436973+00:00'
+py3-pynacl:
+  current_version: 1.6.2
+  last_checked: '2026-12-06T08:03:37.276525+00:00'
+py3-pyparted:
+  current_version: 3.13.0
+  last_checked: '2026-12-05T15:41:35.684180+00:00'
+  latest_version: 3.13.0
+py3-pypdf:
+  current_version: 7.2.0
+  last_checked: '2026-12-06T08:03:21.709954+00:00'
+py3-pyzor:
+  current_version: 1.1.2
+  last_checked: '2026-12-05T15:41:32.569131+00:00'
+  latest_version: release-1-1-2
+py3-qt5:
+  current_version: 5.15.11
+  last_checked: '2026-12-06T08:03:33.172665+00:00'
+py3-raven:
+  current_version: 6.10.0
+  last_checked: '2026-12-06T08:03:43.104061+00:00'
+  latest_version: 6.10.0
+py3-rencode:
+  current_version: 1.0.9
+  last_checked: '2026-12-06T08:03:37.233099+00:00'
+  latest_version: 1.0.9
+py3-scp:
+  current_version: 0.16.2
+  last_checked: '2026-12-06T08:03:59.838119+00:00'
+py3-sentry-sdk:
+  current_version: 3.0.1
+  last_checked: '2026-12-06T08:03:41.099356+00:00'
+py3-service_identity:
+  current_version: 26.1.0
+  last_checked: '2026-12-06T08:03:26.427279+00:00'
+  latest_version: 26.1.0
+py3-sip:
+  current_version: 6.17.3
+  last_checked: '2026-12-06T08:03:35.642127+00:00'
+py3-sphinx-autobuild:
+  current_version: 2025.08.25
+  last_checked: '2026-12-06T08:03:15.543373+00:00'
+py3-sqlalchemy-migrate:
+  current_version: 0.13.0
+  last_checked: '2026-12-06T08:03:28.559899+00:00'
+  latest_version: 0.13.0
+py3-telegram-bot:
+  current_version: '22.8'
+  last_checked: '2026-12-05T15:41:34.357847+00:00'
+  latest_version: '22.8'
+py3-termcolor:
+  current_version: 3.3.0
+  last_checked: '2026-12-06T08:03:19.771858+00:00'
+  latest_version: 1.4.1
+py3-testtools:
+  current_version: 2.9.2
+  last_checked: '2026-12-06T08:03:51.839460+00:00'
+  latest_version: 2.9.2
+py3-unicodecsv:
+  current_version: 0.14.2
+  last_checked: '2026-12-06T08:03:43.406658+00:00'
+  latest_version: 0.14.2
+py3-urllib3:
+  current_version: 2.8.0
+  last_checked: '2026-12-06T08:03:51.064441+00:00'
+  latest_version: 2.8.0
+py3-vcversioner:
+  current_version: 2.16.0.0
+  last_checked: '2026-12-06T08:03:22.315103+00:00'
+  latest_version: 2.16.0.0
+py3-watchdog:
+  current_version: 6.0.0
+  last_checked: '2026-12-06T08:03:42.935022+00:00'
+  latest_version: '5.16'
+py3-websocket-client:
+  current_version: 1.9.2
+  last_checked: '2026-12-05T15:41:35.833674+00:00'
+py3-ws4py:
+  current_version: 0.6.0
+  last_checked: '2026-12-06T08:03:32.857215+00:00'
+  latest_version: 0.6.0
+py3-xlsxwriter:
+  current_version: 3.3.5
+  last_checked: '2026-12-06T08:03:43.773642+00:00'
+py3-yara:
+  current_version: 4.5.8
+  last_checked: '2026-12-06T08:03:58.433105+00:00'
+py3-zabbix:
+  current_version: 0.5.6
+  last_checked: '2026-12-06T08:03:34.164380+00:00'
+  latest_version: 0.5.6
+py3-zipstream:
+  current_version: 1.1.4
+  last_checked: '2026-12-06T08:03:43.003331+00:00'
+  latest_version: 1.1.4
+qownnotes:
+  current_version: 26.3.17
+  last_checked: '2026-12-05T15:41:28.972278+00:00'
+  latest_version: 26.12.2
+qpage:
+  current_version: '3.3'
+  last_checked: '2026-12-06T08:03:31.268591+00:00'
+raft:
+  current_version: 0.18.1
+  last_checked: '2026-12-06T08:03:42.812422+00:00'
+  latest_version: 0.22.1
+rancid:
+  current_version: '3.14'
+  last_checked: '2026-12-06T08:03:40.912327+00:00'
+  latest_version: '3.13'
+rdfind:
+  current_version: 1.8.0
+  last_checked: '2026-12-06T08:03:53.560980+00:00'
+  latest_version: 1.8.0
+re2:
+  current_version: 2025.11.05
+  last_checked: '2026-12-06T08:03:36.754947+00:00'
+  latest_version: '2025-11-05'
+reaver-wps-fork-t6x:
+  current_version: 1.6.6
+  last_checked: '2026-12-05T15:41:28.787215+00:00'
+recon-ng:
+  current_version: 5.1.2
+  last_checked: '2026-12-06T08:03:35.624178+00:00'
+  latest_version: 5.1.2
+redsocks:
+  current_version: '0.5'
+  last_checked: '2026-12-06T08:03:39.104180+00:00'
+remind:
+  current_version: 06.03.09
+  last_checked: '2026-12-06T08:03:18.303938+00:00'
+  latest_version: 06.03.09
+retawq:
+  current_version: 0.2.6c
+  last_checked: '2026-12-06T08:03:59.506849+00:00'
+rp-pppoe:
+  current_version: '4.0'
+  last_checked: '2026-12-06T08:03:57.547959+00:00'
+  latest_version: '4.0'
+rpcsvc-proto:
+  current_version: 1.4.4
+  last_checked: '2026-12-06T08:03:57.187165+00:00'
+  latest_version: 1.4.4
+rsstail:
+  current_version: '2.2'
+  last_checked: '2026-12-05T15:41:25.623002+00:00'
+  latest_version: '2.2'
+rtptools:
+  current_version: '1.22'
+  last_checked: '2026-12-05T15:41:33.654950+00:00'
+  latest_version: '1.22'
+rutorrent:
+  current_version: 5.3.27
+  last_checked: '2026-12-06T08:03:43.406442+00:00'
+  latest_version: 5.3.28
+sblim-sfcc:
+  current_version: 2.2.8
+  last_checked: '2026-12-05T15:41:32.771638+00:00'
+  latest_version: '2_2_8'
+scapy:
+  current_version: 2.8.0
+  last_checked: '2026-12-06T08:03:19.077559+00:00'
+  latest_version: 2.8.0
+sdl2_image:
+  current_version: 2.8.12
+  last_checked: '2026-12-06T08:03:30.222300+00:00'
+  latest_version: 2.8.12
+sdl2_mixer:
+  current_version: 2.8.2
+  last_checked: '2026-12-06T08:03:28.711153+00:00'
+  latest_version: 2.8.2
+sdparm:
+  current_version: '1.12'
+  last_checked: '2026-12-05T15:41:30.063798+00:00'
+  latest_version: '1.12'
+seahorse:
+  current_version: 47.0.1
+  last_checked: '2026-12-06T08:03:44.710484+00:00'
+  latest_version: 47.0.1
+sfic:
+  current_version: 0.1.7
+  last_checked: '2026-12-06T08:03:51.793337+00:00'
+shellinabox:
+  current_version: '2.21'
+  last_checked: '2026-12-05T15:41:25.722642+00:00'
+  latest_version: '2.21'
+simde:
+  current_version: 0.8.2
+  last_checked: '2026-12-06T08:03:32.628883+00:00'
+  latest_version: 0.8.2
+sipexer:
+  current_version: 2.1.0
+  last_checked: '2026-12-05T15:41:30.682885+00:00'
+sipgrep:
+  current_version: 2.2.5
+  last_checked: '2026-12-05T15:41:35.493379+00:00'
+  latest_version: 3.0.2
+sleuthkit:
+  current_version: 4.15.0
+  last_checked: '2026-12-06T08:03:27.794063+00:00'
+  latest_version: 4.15.0
+snapper:
+  current_version: 0.13.2
+  last_checked: '2026-12-05T15:41:27.473511+00:00'
+  latest_version: 0.13.2
+sngrep:
+  current_version: 1.10.0
+  last_checked: '2026-12-06T08:03:34.619097+00:00'
+  latest_version: 1.10.0
+snowball:
+  current_version: 3.1.1
+  last_checked: '2026-12-06T08:03:57.161579+00:00'
+  latest_version: 3.2.1
+sofia-sip:
+  current_version: 1.13.19
+  last_checked: '2026-12-06T08:03:47.350579+00:00'
+  latest_version: 1.13.20
+soxr:
+  current_version: 0.1.3
+  last_checked: '2026-12-06T08:03:30.907474+00:00'
+  latest_version: 0.1.3
+spandsp3:
+  current_version: 3.1.1
+  last_checked: '2026-12-06T08:03:51.399448+00:00'
+speedcrunch:
+  current_version: '0.12'
+  last_checked: '2026-12-05T15:41:31.413729+00:00'
+  latest_version: 1.2.0
+speedtest:
+  current_version: 5.2.5
+  last_checked: '2026-12-05T15:41:32.518379+00:00'
+  latest_version: 1.4.0
+speedtest-cli:
+  current_version: 2.1.3
+  last_checked: '2026-12-06T08:03:44.910683+00:00'
+  latest_version: 2.1.3
+spice-html5:
+  current_version: 0.3.0
+  last_checked: '2026-12-05T15:41:29.188100+00:00'
+srain:
+  current_version: 1.8.1
+  last_checked: '2026-12-05T15:41:33.645287+00:00'
+  latest_version: 1.8.1
+sshsrv:
+  current_version: '1.0'
+  last_checked: '2026-12-05T15:41:35.461783+00:00'
+sslh:
+  current_version: 2.3.1
+  last_checked: '2026-12-06T08:03:15.463222+00:00'
+  latest_version: 2.3.1
+statserial:
+  current_version: '1.1'
+  last_checked: '2026-12-06T08:03:53.616460+00:00'
+  latest_version: '1.1'
+steghide:
+  current_version: 0.5.1.1
+  last_checked: '2026-12-05T15:41:30.409983+00:00'
+  latest_version: 0.5.1
+sthttpd:
+  current_version: 2.27.1
+  last_checked: '2026-12-05T15:41:33.044107+00:00'
+  latest_version: '2.29'
+stoken:
+  current_version: '0.93'
+  last_checked: '2026-12-06T08:03:46.749104+00:00'
+  latest_version: '0.93'
+subtitleeditor:
+  current_version: 0.56.2
+  last_checked: '2026-12-05T15:41:26.566326+00:00'
+  latest_version: 0.56.2
+swaks:
+  current_version: '20240103.0'
+  last_checked: '2026-12-05T15:41:34.415310+00:00'
+  latest_version: '20240103.0'
+swatch:
+  current_version: 3.2.4
+  last_checked: '2026-12-06T08:03:27.199609+00:00'
+tdrop:
+  current_version: 0.5.0
+  last_checked: '2026-12-05T15:41:26.886930+00:00'
+  latest_version: 0.5.0
+terminator:
+  current_version: 2.1.6
+  last_checked: '2026-12-06T08:03:30.784628+00:00'
+  latest_version: '1.91'
+tesseract-ocr:
+  current_version: 5.5.5
+  last_checked: '2026-12-06T08:03:46.468204+00:00'
+texmaker:
+  current_version: 6.0.1
+  last_checked: '2026-12-05T15:41:29.530082+00:00'
+  latest_version: 6.0.2
+thttpd:
+  current_version: '2.29'
+  last_checked: '2026-12-06T08:03:44.531828+00:00'
+  latest_version: '2.29'
+tilda:
+  current_version: 2.0.0
+  last_checked: '2026-12-06T08:03:35.609488+00:00'
+  latest_version: 2.0.0
+tint2:
+  current_version: 17.1.3
+  last_checked: '2026-12-06T08:03:41.445813+00:00'
+  latest_version: 17.1.3
+todo.txt-cli:
+  current_version: 2.15.0
+  last_checked: '2026-12-06T08:04:00.404532+00:00'
+tokei:
+  current_version: 14.0.0
+  last_checked: '2026-12-06T08:03:39.597651+00:00'
+  latest_version: 15.0.0
+traefik:
+  current_version: 3.8.0
+  last_checked: '2026-12-06T08:03:59.456163+00:00'
+  latest_version: 3.8.0
+ttl:
+  current_version: 0.26.0
+  last_checked: '2026-12-05T15:41:31.524234+00:00'
+  latest_version: 0.27.0
+ubridge:
+  current_version: 1.3.2
+  last_checked: '2026-12-06T08:03:41.721759+00:00'
+  latest_version: 0.1.11
+ubuntu-archive-keyring:
+  current_version: 2023.11.28.1
+  last_checked: '2026-12-05T15:41:29.904170+00:00'
+  latest_version: 2023.11.28
+v4l-utils:
+  current_version: 1.32.0
+  last_checked: '2026-12-06T08:03:58.882913+00:00'
+  latest_version: 1.32.0
+vcdimager:
+  current_version: 2.0.1
+  last_checked: '2026-12-05T15:41:26.613018+00:00'
+  latest_version: 2.0.1
+vidcutter:
+  current_version: 6.0.5.3
+  last_checked: '2026-12-05T15:41:30.065251+00:00'
+  latest_version: 6.0.5.3
+volatility3:
+  current_version: 2.28.2
+  last_checked: '2026-12-05T15:41:26.015880+00:00'
+  latest_version: 2.28.2
+vorbis-tools:
+  current_version: 1.4.3
+  last_checked: '2026-12-06T08:03:35.023284+00:00'
+  latest_version: 1.4.3
+vpcs:
+  current_version: 0.8.4
+  last_checked: '2026-12-06T08:03:37.894951+00:00'
+  latest_version: 0.8.5
+w_scan2:
+  current_version: 1.0.17
+  last_checked: '2026-12-05T15:41:27.842478+00:00'
+  latest_version: 1.0.17
+webalizer:
+  current_version: 2.23.08
+  last_checked: '2026-12-06T08:03:24.063375+00:00'
+websocketd:
+  current_version: 0.4.2
+  last_checked: '2026-12-06T08:03:15.432165+00:00'
+wireless-tools:
+  current_version: 30_pre9
+  last_checked: '2026-12-06T08:03:56.298996+00:00'
+  latest_version: '29'
+wmi-client:
+  current_version: 1.3.16
+  last_checked: '2026-12-06T08:03:58.611442+00:00'
+wok:
+  current_version: 3.0.0
+  last_checked: '2026-12-05T15:41:33.798495+00:00'
+wsmancli:
+  current_version: 2.8.0
+  last_checked: '2026-12-05T15:41:29.932060+00:00'
+wt:
+  current_version: 4.14.4
+  last_checked: '2026-12-05T15:41:35.839144+00:00'
+  latest_version: 4.15.0
+x2goserver:
+  current_version: 4.1.0.6
+  last_checked: '2026-12-06T08:03:15.812077+00:00'
+  latest_version: 4.1.0.6
+xapian-bindings:
+  current_version: 2.0.0
+  last_checked: '2026-12-06T08:03:15.336797+00:00'
+  latest_version: 0.1.0
+xapian-core:
+  current_version: 2.0.0
+  last_checked: '2026-12-06T08:03:56.450265+00:00'
+  latest_version: 2.2.0
+xapian-omega:
+  current_version: 2.0.0
+  last_checked: '2026-12-06T08:03:42.687810+00:00'
+xmlstarlet:
+  current_version: 1.7.0
+  last_checked: '2026-12-06T08:03:32.387424+00:00'
+  latest_version: 1.7.0
+xmltoman:
+  current_version: '0.6'
+  last_checked: '2026-12-06T08:03:54.340855+00:00'
+  latest_version: '0.6'
+xmltv:
+  current_version: 1.4.0
+  last_checked: '2026-12-06T08:03:16.874465+00:00'
+  latest_version: 1.4.0
+yad:
+  current_version: '15.0'
+  last_checked: '2026-12-06T08:03:45.207097+00:00'
+  latest_version: '15.0'
+yadifa:
+  current_version: 3.0.10
+  last_checked: '2026-12-06T08:03:20.421593+00:00'
+  latest_version: 3.0.3
+yersinia:
+  current_version: 0.8.2
+  last_checked: '2026-12-06T08:03:20.175035+00:00'
+  latest_version: 0.8.2

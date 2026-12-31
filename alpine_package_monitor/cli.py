@@ -22,22 +22,60 @@ def build_parser() -> argparse.ArgumentParser:
         action="version",
         version="alpine-package-monitor %(prog)s",
     )
-    parser.add_argument(
-        "--config",
-        type=str,
-        default=str(DEFAULT_CONFIG_PATH),
-        help=f"Path to configuration YAML (default: {DEFAULT_CONFIG_PATH})",
-    )
-    parser.add_argument(
+
+    subparsers = parser.add_subparsers(dest="command", help="Available commands")
+
+    # Check command (default)
+    check_parser = subparsers.add_parser("check", help="Run package check (default)")
+    add_common_args(check_parser)
+    check_parser.add_argument(
         "--format",
         choices=["console", "json", "csv"],
         default="console",
         help="Output format (default: console)",
     )
-    parser.add_argument(
+    check_parser.add_argument(
         "--dry-run",
         action="store_true",
         help="Do everything except sending notifications and saving history.",
+    )
+    check_parser.add_argument(
+        "--filter",
+        type=str,
+        default="",
+        help="Comma-separated list of categories to show (upgrade, up-to-date, no-version, downgrade, invalid). Default: all",
+    )
+
+    # Serve command
+    serve_parser = subparsers.add_parser("serve", help="Start web server")
+    add_common_args(serve_parser)
+    serve_parser.add_argument(
+        "--host",
+        type=str,
+        default="127.0.0.1",
+        help="Host to bind (default: 127.0.0.1)",
+    )
+    serve_parser.add_argument(
+        "--port",
+        type=int,
+        default=8080,
+        help="Port to bind (default: 8080)",
+    )
+    serve_parser.add_argument(
+        "--reload",
+        action="store_true",
+        help="Enable auto-reload for development",
+    )
+
+    return parser
+
+
+def add_common_args(parser: argparse.ArgumentParser) -> None:
+    parser.add_argument(
+        "--config",
+        type=str,
+        default=str(DEFAULT_CONFIG_PATH),
+        help=f"Path to configuration YAML (default: {DEFAULT_CONFIG_PATH})",
     )
     parser.add_argument(
         "--verbose",
@@ -51,19 +89,9 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="Disable Telegram notifications even if configured.",
     )
-    parser.add_argument(
-        "--filter",
-        type=str,
-        default="",
-        help="Comma-separated list of categories to show (upgrade, up-to-date, no-version, downgrade, invalid). Default: all",
-    )
-    return parser
 
 
-def main(argv: list[str] | None = None) -> int:
-    parser = build_parser()
-    args = parser.parse_args(argv)
-
+def run_check(args: argparse.Namespace) -> int:
     logging.basicConfig(
         level=max(logging.WARNING - (args.verbose * 10), logging.DEBUG),
         format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
@@ -116,6 +144,45 @@ def main(argv: list[str] | None = None) -> int:
         print(format_csv(results))
 
     return 0
+
+
+def run_serve(args: argparse.Namespace) -> int:
+    import uvicorn
+
+    logging.basicConfig(
+        level=max(logging.WARNING - (args.verbose * 10), logging.DEBUG),
+        format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
+    )
+
+    logger.info("Starting web server on %s:%d", args.host, args.port)
+
+    uvicorn.run(
+        "alpine_package_monitor.web.main:app",
+        host=args.host,
+        port=args.port,
+        reload=args.reload,
+        log_level=logging.getLevelName(
+            max(logging.WARNING - (args.verbose * 10), logging.DEBUG)
+        ).lower(),
+    )
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = build_parser()
+    args = parser.parse_args(argv)
+
+    # Default to check command if no subcommand given
+    if not args.command:
+        args.command = "check"
+
+    if args.command == "check":
+        return run_check(args)
+    elif args.command == "serve":
+        return run_serve(args)
+    else:
+        parser.print_help()
+        return 1
 
 
 if __name__ == "__main__":
